@@ -26,9 +26,22 @@ python scripts/04_census.py data/practice_s44_u3.csv 44 --plot                  
 python scripts/04_census.py data/pop_s44_c1_d4_v17.csv 44 --plot --heldout-exclude data/practice_s44_u3.csv   # 本番
 ```
 
+## 結果（2026-11-30、基準 v2）
+| 段階 | 数 |
+|---|---|
+| 列挙 | 131（TESScut で確定 130） |
+| 切り出し不能 | 3 |
+| 解析 | 128（A 79 / B 37 / C 11 / N 1） |
+| 確かな周期（A かつ P/2P の曖昧フラグなし） | 72 |
+| 既知（LCDB 2023-10 で U≥2、または TSSYS-EDR2） | 63 |
+| **確かな周期で、既知でない** | **28** → `results/s44_c1_d4_firm_unmeasured.csv` |
+
+- 台帳（全 131 行）：`results/pop_s44_c1_d4_v17_census.csv`。
+- 28 天体には 1 割前後の取り違え（主に 2 倍）が混ざりうる（下の検証の正答率から）。備考列に、LCDB の低信頼の周期との比較と、4 回転未満の遅い天体への注意がある。
+
 ## 検証
 - 練習台（LCDB U=3 の 24 天体、基準作りに使用）：再現（|P/P_LCDB−1|<1%）20/23。
-- 検証組（練習台に入っていない U=3 の 15 天体、基準 v2 を固定してから解析）：結果は `results/pop_s44_c1_d4_v17_census.meta.json`。
+- 検証組（練習台に入っていない U=3 の 15 天体、基準 v2 を固定してから解析）：全体 11/15、品質 A 10/11、**確かな周期 9/10**。外れは 2 倍の周期を拾った 1146 Biarmia。
 
 ## 限界
 - 「未測定」は LCDB 2023-10 版（U≥2）と TSSYS-EDR2（Takács+2025）の 44 天体に無い、という意味に限る。TSSYS の全データ（S42–46 を含む）は未公開。
