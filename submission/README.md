@@ -49,8 +49,11 @@ TESS S44・カメラ 1・CCD 4 の「確かな周期で、既知でない」28 �
   - 28 件では、前半と後半の差が σ を超えたのは 20736 だけ（2.3σ）。表の備考に記載した。
 
 ### 2b. 参考文献の照合（**ほぼ済み**、2026-11-30）
-- Crossref・ASCL・arXiv で 5 件を確認した。TSSYS-EDR2 は PASP 137, 044401（2025）に掲載済みとわかったので、arXiv から差し替えた。
-- [ ] 残り 2 件（SkyBoT の Berthier+2006 の題名、McNeill+2023 の全項目）は、ADS が応答せず Crossref も回数制限に当たって未確認。時間をおいて ADS で確かめる。
+- Crossref・ASCL・arXiv・IOP で 6 件を確認した。TSSYS-EDR2 は PASP 137, 044401（2025）に掲載済みとわかったので、arXiv から差し替えた。McNeill+2023 は doi:10.3847/1538-3881/acf194。
+- [ ] 残りは SkyBoT（Berthier+2006）の題名だけ。ADS が応答せず、Crossref も回数制限に当たって未確認。時間をおいて ADS で確かめる。
+
+### 2c. 提出範囲（**未定**。決め方は `notes/decisions.md`「提出範囲の決め方」）
+- CCD 4 だけか、カメラ 1 全体か。CCD 1〜3 の独立検証組の結果が出てから決める。件数は判断の材料にしない。
 
 ### 3. ALCDEF（ライトカーブの登録）
 - [ ] ALCDEF 標準 v2.3.0 の PDF を読み、必須キーワードを確定する（https://www.alcdef.org/docs/ALCDEF_Standard.pdf）

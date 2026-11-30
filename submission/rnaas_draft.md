@@ -66,7 +66,7 @@ This paper includes data collected by the TESS mission, which are publicly avail
 - [未確認：巻・頁は Berthier+2016 MNRAS 458, 3394 の参考文献欄とだけ一致。題名は未確認] Berthier, J., Vachier, F., Thuillot, W., et al. 2006, in ASP Conf. Ser. 351, Astronomical Data Analysis Software and Systems XV, 367 (SkyBoT)
 - [確認済] Brasseur, C. E., Phillip, C., Fleming, S. W., Mullally, S. E., & White, R. L. 2019, Astrocut: Tools for creating cutouts of TESS images, Astrophysics Source Code Library, ascl:1905.007
 - [確認済] Burke, C. J., Levine, A., Fausnaugh, M., et al. 2020, TESS-Point: High precision TESS pointing tool, Astrophysics Source Code Library, ascl:2003.001
-- [未確認：題名・著者・DOI すべて未確認。ADS の書誌コードは 2023AJ....166..152M] McNeill, A., et al. 2023, AJ, 166, 152
+- [確認済：Crossref と IOP の論文ページ] McNeill, A., Gowanlock, M., Mommert, M., et al. 2023, AJ, 166, 152, doi:10.3847/1538-3881/acf194
 - [確認済] Pál, A., Szakáts, R., Kiss, C., et al. 2020, ApJS, 247, 26, doi:10.3847/1538-4365/ab64f0
 - [確認済。**PASP に掲載済み**] Takács, N., Kiss, C., Szakáts, R., & Pál, A. 2025, PASP, 137, 044401, doi:10.1088/1538-3873/adc0c1 (Solar System Objects Observed with TESS—Early Data Release 2)
 - [確認済] Warner, B. D., Harris, A. W., & Pravec, P. 2009, Icarus, 202, 134, doi:10.1016/j.icarus.2009.02.003
