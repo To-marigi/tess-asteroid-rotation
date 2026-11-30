@@ -16,6 +16,8 @@
   },
   "n_firm": 72,
   "n_firm_unknown": 28,
+  "n_firm_v3": 67,
+  "n_firm_v3_unknown": 27,
   "n_AB_unknown": 55,
   "n_known": 63
  },
@@ -46,6 +48,15 @@
   "firm": {
    "n": 10,
    "same": 9
+  },
+  "firm_v3": {
+   "n": 8,
+   "same": 8
+  },
+  "removed_by_odd": {
+   "n": 2,
+   "same": 1,
+   "not_same": 1
   }
  },
  "n": 131,
@@ -102,5 +113,5 @@
    1
   ]
  ],
- "created": "2026-11-30T22:07:06"
+ "created": "2026-11-30T22:32:12"
 }

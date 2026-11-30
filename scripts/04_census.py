@@ -52,7 +52,7 @@ def main():
     ap.add_argument("pop"); ap.add_argument("sector", type=int)
     ap.add_argument("--workers", type=int, default=2); ap.add_argument("--plot", action="store_true")
     ap.add_argument("--only-lcdb-u3", action="store_true"); ap.add_argument("--limit", type=int)
-    ap.add_argument("--heldout-exclude", help="練習台の番号の CSV（num 列）。ここに無い LCDB U=3 を検証組として再現率を数える")
+    ap.add_argument("--heldout-exclude", nargs="+", help="除外する番号の CSV（num 列、複数可）。どれにも無い LCDB U=3 を検証組として再現率を数える")
     a = ap.parse_args()
     pop = pd.read_csv(a.pop)
     lc = pd.read_csv(ROOT / "data/lcdb_summary.csv", low_memory=False)
@@ -87,7 +87,7 @@ def main():
         for k in ["status", "quality", "P_double_h", "P_single_h", "f_lc", "snr", "amp_pp", "p_odd", "halves_agree",
                   "ctrl_ratio", "pixel_alias", "period_limited", "arc_days", "n_used", "cadence_min", "V_pred_med",
                   "mag_err_med", "flux_med", "cams", "ccds", "note", "ratio_2f", "ratio_halff", "ambig_half",
-                  "ambig_double"]:
+                  "ambig_double", "p_odd"]:
             row[k] = r.get(k)
         row["lcdb_match"] = lcdb_compare(row["P_double_h"] if row["P_double_h"] is not None else np.nan,
                                          row["lcdb_P"]) if row.get("status") == "ok" else None
@@ -98,8 +98,13 @@ def main():
     C["lcdb_known"] = C["lcdb_P"].notna() & (C["lcdb_Unum"] >= 2)
     C["known"] = C["lcdb_known"] | C["in_tssys_edr2"]
     C["firm"] = (C["quality"] == "A") & (C["ambig_half"] == False) & (C["ambig_double"] == False)
+    # v3 候補（検証のみ）: 奇数次の調和に根拠がない（p_odd > 0.01）ものを曖昧とする
+    C["ambig_odd"] = pd.to_numeric(C["p_odd"], errors="coerce") > 0.01
+    C["firm_v3"] = C["firm"] & ~C["ambig_odd"]
     if a.heldout_exclude:
-        prac = set(pd.read_csv(a.heldout_exclude)["num"].astype(int))
+        prac = set()
+        for f_ in a.heldout_exclude:
+            prac |= set(pd.read_csv(f_)["num"].astype(int))
         C["heldout"] = (C["lcdb_Unum"] == 3) & ~C["num"].astype(int).isin(prac)
     else:
         C["heldout"] = False
@@ -113,6 +118,7 @@ def main():
         n_error=int((C["status"] == "error").sum()), n_analyzed=int(ok.sum()),
         n_by_quality=C.loc[ok, "quality"].value_counts().to_dict(),
         n_firm=int(C["firm"].sum()), n_firm_unknown=int((C["firm"] & ~C["known"]).sum()),
+        n_firm_v3=int(C["firm_v3"].sum()), n_firm_v3_unknown=int((C["firm_v3"] & ~C["known"]).sum()),
         n_AB_unknown=int((C["quality"].isin(["A", "B"]) & ~C["known"]).sum()),
         n_known=int(C["known"].sum()))
     H = C[C["heldout"] & ok]
@@ -125,7 +131,11 @@ def main():
                        by_quality={q: dict(n=int((H["quality"] == q).sum()),
                                            same=int(((H["quality"] == q) & (H["lcdb_match"] == "same")).sum()))
                                    for q in ["A", "B", "C", "N"]},
-                       firm=dict(n=int(H["firm"].sum()), same=int((H["firm"] & (H["lcdb_match"] == "same")).sum())))
+                       firm=dict(n=int(H["firm"].sum()), same=int((H["firm"] & (H["lcdb_match"] == "same")).sum())),
+                       firm_v3=dict(n=int(H["firm_v3"].sum()), same=int((H["firm_v3"] & (H["lcdb_match"] == "same")).sum())),
+                       removed_by_odd=dict(n=int((H["firm"] & H["ambig_odd"]).sum()),
+                                           same=int((H["firm"] & H["ambig_odd"] & (H["lcdb_match"] == "same")).sum()),
+                                           not_same=int((H["firm"] & H["ambig_odd"] & (H["lcdb_match"] != "same")).sum())))
     meta = dict(pop=a.pop, sector=a.sector, breakdown=breakdown, heldout=heldout, n=len(C), status=C["status"].value_counts(dropna=False).to_dict(),
                 quality=C["quality"].value_counts(dropna=False).to_dict(),
                 lcdb_match_by_quality=C.groupby(["quality", "lcdb_match"]).size().reset_index().values.tolist(),
