@@ -1,0 +1,52 @@
+CCD 中心 RA=58.83 Dec=14.71 半径=8.64°
+  JD 2459499.5: V≤17.0 の番号付き 64、CCD 上 37
+  JD 2459500.5: V≤17.0 の番号付き 76、CCD 上 41
+  JD 2459501.5: V≤17.0 の番号付き 76、CCD 上 42
+  JD 2459502.5: V≤17.0 の番号付き 76、CCD 上 43
+  JD 2459503.5: V≤17.0 の番号付き 75、CCD 上 43
+  JD 2459504.5: V≤17.0 の番号付き 73、CCD 上 42
+  JD 2459505.5: V≤17.0 の番号付き 72、CCD 上 42
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459506.5: V≤17.0 の番号付き 72、CCD 上 39
+  JD 2459507.5: V≤17.0 の番号付き 71、CCD 上 39
+  JD 2459508.5: V≤17.0 の番号付き 70、CCD 上 39
+  JD 2459509.5: V≤17.0 の番号付き 70、CCD 上 39
+  JD 2459510.5: V≤17.0 の番号付き 94、CCD 上 49
+  JD 2459511.5: V≤17.0 の番号付き 92、CCD 上 48
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459512.5: V≤17.0 の番号付き 90、CCD 上 51
+  JD 2459513.5: V≤17.0 の番号付き 86、CCD 上 51
+  JD 2459514.5: V≤17.0 の番号付き 86、CCD 上 51
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459515.5: V≤17.0 の番号付き 87、CCD 上 50
+  JD 2459516.5: V≤17.0 の番号付き 89、CCD 上 51
+  JD 2459517.5: V≤17.0 の番号付き 87、CCD 上 50
+  JD 2459518.5: V≤17.0 の番号付き 86、CCD 上 50
+  JD 2459519.5: V≤17.0 の番号付き 85、CCD 上 49
+  JD 2459520.5: V≤17.0 の番号付き 107、CCD 上 68
+  JD 2459521.5: V≤17.0 の番号付き 106、CCD 上 66
+  JD 2459522.5: V≤17.0 の番号付き 104、CCD 上 67
+  JD 2459523.5: V≤17.0 の番号付き 102、CCD 上 67
+  JD 2459524.5: V≤17.0 の番号付き 100、CCD 上 68
+  JD 2459525.5: V≤17.0 の番号付き 102、CCD 上 68
+  TESScut 確認 0/94
+  TESScut 確認 25/94
+  TESScut 確認 50/94
+  TESScut 確認 75/94
+{
+ "sector": 44,
+ "cam": 1,
+ "ccd": 1,
+ "vmax": 17.0,
+ "step_days": 1.0,
+ "center": [
+  58.832768786780385,
+  14.70863309352518
+ ],
+ "radius_deg": 8.638989363484672,
+ "n_population": 94,
+ "n_confirmed": 92,
+ "skybot_url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php",
+ "skybot_location": "500 (geocenter)",
+ "created": "2026-11-30T23:28:33"
+}

@@ -1,0 +1,15 @@
+{
+ "inputs": [
+  "data/pop_s44_c1_d1_v17.csv",
+  "data/pop_s44_c1_d2_v17.csv",
+  "data/pop_s44_c1_d3_v17.csv"
+ ],
+ "n_each": {
+  "1-1": 94,
+  "1-2": 81,
+  "1-3": 106
+ },
+ "n_union": 260,
+ "n_multi_ccd": 20,
+ "created": "2026-11-30T23:31:26"
+}
