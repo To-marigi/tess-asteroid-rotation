@@ -40,3 +40,6 @@ TESScut（MAST）、JPL Horizons、SkyBoT（IMCCE）、LCDB（minplanobs.org）�
 
 ## セットアップ
 Python 3.14、numpy 2.4、astropy 8.0、astroquery 0.4.11、pandas、scipy、matplotlib、requests、tess-point。
+
+## ライセンス
+MIT（`LICENSE`）。ただし `data/` と `results/` の元になったカタログ・観測データ（TESS、JPL Horizons、SkyBoT、LCDB、TSSYS-EDR2 など）は、それぞれの提供元の条件に従う。LCDB の生データと要約 CSV はリポジトリに含めていない（`scripts/01_lcdb.py` で作り直せる）。使うときは元の論文やデータを引用してください（LCDB: Warner, Harris & Pravec 2009, Icarus 202, 134）。
