@@ -1,0 +1,106 @@
+{
+ "pop": "data/pop_s44_c1_d4_v17.csv",
+ "sector": 44,
+ "breakdown": {
+  "n_enumerated": 131,
+  "n_tesscut_confirmed": 130,
+  "n_no_cutout": 3,
+  "n_too_few_points": 0,
+  "n_error": 0,
+  "n_analyzed": 128,
+  "n_by_quality": {
+   "A": 79,
+   "B": 37,
+   "C": 11,
+   "N": 1
+  },
+  "n_firm": 72,
+  "n_firm_unknown": 28,
+  "n_AB_unknown": 55,
+  "n_known": 63
+ },
+ "heldout": {
+  "n_heldout_enumerated": 15,
+  "n_heldout_analyzed": 15,
+  "reproduced_same_1pct": 11,
+  "harmonic": 2,
+  "other": 2,
+  "by_quality": {
+   "A": {
+    "n": 11,
+    "same": 10
+   },
+   "B": {
+    "n": 3,
+    "same": 1
+   },
+   "C": {
+    "n": 0,
+    "same": 0
+   },
+   "N": {
+    "n": 1,
+    "same": 0
+   }
+  },
+  "firm": {
+   "n": 10,
+   "same": 9
+  }
+ },
+ "n": 131,
+ "status": {
+  "ok": 128,
+  "no_cutout": 3
+ },
+ "quality": {
+  "A": 79,
+  "B": 37,
+  "C": 11,
+  "null": 3,
+  "N": 1
+ },
+ "lcdb_match_by_quality": [
+  [
+   "A",
+   "double",
+   2
+  ],
+  [
+   "A",
+   "other",
+   8
+  ],
+  [
+   "A",
+   "same",
+   42
+  ],
+  [
+   "B",
+   "double",
+   2
+  ],
+  [
+   "B",
+   "other",
+   6
+  ],
+  [
+   "B",
+   "same",
+   4
+  ],
+  [
+   "C",
+   "other",
+   1
+  ],
+  [
+   "N",
+   "other",
+   1
+  ]
+ ],
+ "created": "2026-11-30T22:07:06"
+}

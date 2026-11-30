@@ -1,0 +1,58 @@
+CCD 中心 RA=46.74 Dec=11.68 半径=8.57°
+  JD 2459499.5: V≤17.0 の番号付き 68、CCD 上 38
+  JD 2459500.5: V≤17.0 の番号付き 88、CCD 上 50
+  JD 2459501.5: V≤17.0 の番号付き 89、CCD 上 49
+  JD 2459502.5: V≤17.0 の番号付き 90、CCD 上 49
+  JD 2459503.5: V≤17.0 の番号付き 90、CCD 上 47
+  JD 2459504.5: V≤17.0 の番号付き 87、CCD 上 46
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459505.5: V≤17.0 の番号付き 85、CCD 上 46
+  JD 2459506.5: V≤17.0 の番号付き 82、CCD 上 49
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459507.5: V≤17.0 の番号付き 80、CCD 上 49
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459508.5: V≤17.0 の番号付き 81、CCD 上 48
+  JD 2459509.5: V≤17.0 の番号付き 83、CCD 上 47
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459510.5: V≤17.0 の番号付き 127、CCD 上 76
+  JD 2459511.5: V≤17.0 の番号付き 126、CCD 上 74
+  JD 2459512.5: V≤17.0 の番号付き 127、CCD 上 71
+  JD 2459513.5: V≤17.0 の番号付き 125、CCD 上 70
+  JD 2459514.5: V≤17.0 の番号付き 123、CCD 上 73
+  JD 2459515.5: V≤17.0 の番号付き 121、CCD 上 68
+  JD 2459516.5: V≤17.0 の番号付き 119、CCD 上 69
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459517.5: V≤17.0 の番号付き 118、CCD 上 64
+  JD 2459518.5: V≤17.0 の番号付き 117、CCD 上 64
+  JD 2459519.5: V≤17.0 の番号付き 118、CCD 上 62
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459520.5: V≤17.0 の番号付き 154、CCD 上 84
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459521.5: V≤17.0 の番号付き 153、CCD 上 83
+  JD 2459522.5: V≤17.0 の番号付き 152、CCD 上 84
+  JD 2459523.5: V≤17.0 の番号付き 146、CCD 上 85
+  JD 2459524.5: V≤17.0 の番号付き 145、CCD 上 85
+  JD 2459525.5: V≤17.0 の番号付き 142、CCD 上 84
+  TESScut 確認 0/131
+  TESScut 確認 25/131
+  TESScut 確認 50/131
+  TESScut 確認 75/131
+  TESScut 確認 100/131
+  TESScut 確認 125/131
+{
+ "sector": 44,
+ "cam": 1,
+ "ccd": 4,
+ "vmax": 17.0,
+ "step_days": 1.0,
+ "center": [
+  46.7382595739764,
+  11.675454545454546
+ ],
+ "radius_deg": 8.565391696649202,
+ "n_population": 131,
+ "n_confirmed": 130,
+ "skybot_url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php",
+ "skybot_location": "500 (geocenter)",
+ "created": "2026-11-30T20:56:27"
+}
