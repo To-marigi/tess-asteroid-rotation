@@ -1,0 +1,19 @@
+{
+  "title": "Rotation-period candidates for 28 main-belt asteroids from TESS Sector 44 (Camera 1, CCD 4)",
+  "upload_type": "dataset",
+  "description": "<<paste the Summary, Validation and Caveats sections of submission/zenodo_description.md as HTML>>",
+  "creators": [
+    {"name": "<<Family, Given>>", "affiliation": "<<Independent>>", "orcid": "<<optional>>"}
+  ],
+  "keywords": ["asteroids", "rotation periods", "TESS", "light curves", "main belt", "photometry"],
+  "license": "cc-by-4.0",
+  "version": "<<v1.0>>",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "<<GitHub repository URL>>", "relation": "isSupplementTo", "scheme": "url"},
+    {"identifier": "10.1088/1538-3873/adc0c1", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.3847/1538-4365/ab64f0", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.1016/j.icarus.2009.02.003", "relation": "references", "scheme": "doi"}
+  ],
+  "notes": "Periods are candidates: held-out validation reproduced 9/10 firm periods; ~10% may be wrong (mostly by a factor of 2). 'Not previously measured' refers only to LCDB 2023-10 (U>=2) and TSSYS-EDR2."
+}
