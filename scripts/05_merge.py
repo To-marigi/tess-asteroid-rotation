@@ -45,6 +45,9 @@ def merge_pop(files, out):
 def merge_ledger(censuses, pops, out):
     L = pd.concat([pd.read_csv(c) for c in censuses], ignore_index=True)
     L = L.drop_duplicates("num", keep="last").set_index("num")
+    # TESScut が「このセクターを通っていない」と返したものは解析の失敗ではないので、独立の区分にする（ラベルの付け替えのみ）
+    nc = (L["status"] == "error") & L["note"].astype(str).str.contains("does not cross requested sectors")
+    L.loc[nc, "status"] = "tesscut_not_crossing"
     mem = {}
     for f in pops:
         for n in pd.read_csv(f)["num"]:
@@ -74,6 +77,8 @@ def merge_ledger(censuses, pops, out):
     fu = Path(out).with_name(Path(out).stem.replace("_ledger", "") + "_firm_unmeasured.csv")
     U[cols].to_csv(fu, index=False, encoding="utf-8-sig")
     meta = dict(censuses=censuses, pops=pops, n_enumerated_union=len(L),
+                n_tesscut_confirmed=int(L["tesscut_confirmed"].astype(str).eq("True").sum()),
+                n_tesscut_not_crossing=int((L["status"] == "tesscut_not_crossing").sum()),
                 n_no_cutout=int((L["status"] == "no_cutout").sum()), n_too_few=int((L["status"] == "too_few_points").sum()),
                 n_error=int((L["status"] == "error").sum()), n_analyzed=int(ok.sum()),
                 n_by_quality=L.loc[ok, "quality"].value_counts().to_dict(), n_firm=int(L["firm"].sum()),

@@ -1,0 +1,71 @@
+{
+ "number": 4307,
+ "sector": 44,
+ "size": 21,
+ "r_ap": 2.0,
+ "n_frames": 237,
+ "n_good": 234,
+ "n_tplok": 234,
+ "n_pos": 234,
+ "t_start": 2500.216914000402,
+ "t_end": 2501.855880281763,
+ "cams": [
+  1
+ ],
+ "ccds": [
+  3
+ ],
+ "speed_px_d": 43.19002869813319,
+ "n_contam_cut": 35,
+ "flux_med": 78.04828800201416,
+ "name": "4307 Cherepashchuk (1976 UK2)",
+ "V_pred_med": 16.21931848297714,
+ "alpha_range": [
+  8.809872851391454,
+  9.638986954196973
+ ],
+ "n_edge": 0,
+ "ctrl_mad_mag": [
+  0.041312225825747916,
+  0.03744271746759972,
+  0.05581690216771584,
+  0.04442829889094012
+ ],
+ "n_used": 162,
+ "arc_days": 1.3473173019001479,
+ "mag_err_med": 0.0359705386918778,
+ "inst_mag_med": -4.749449748954566,
+ "status": "ok",
+ "cadence_min": 10.000694229674991,
+ "f_lc": 17.64766173971553,
+ "snr": 15.505419744497646,
+ "amp_peak": 0.09704006673408062,
+ "second_f": 2.1524254130115255,
+ "second_ratio": 0.4674444340048459,
+ "ctrl_ratio": 0.03315182620102275,
+ "n_rejected_by_ctrl": 0,
+ "rejected_f": [],
+ "P_double_h": 2.7199070736933635,
+ "P_single_h": 1.3599535368466817,
+ "p_odd": 0.6223586428438213,
+ "amp_pp": 0.19778686659015496,
+ "resid_rms": 0.06188650802076375,
+ "chi2_red": 2.7294130476635408,
+ "halves_agree": [
+  null,
+  null
+ ],
+ "pixel_alias": false,
+ "v_px_d": [
+  12.229694493748214,
+  41.40294278541137
+ ],
+ "period_limited": false,
+ "alias_bad": false,
+ "ctrl_bad": false,
+ "ratio_2f": 0.17245728735439858,
+ "ratio_halff": 0.10588940040626525,
+ "ambig_half": false,
+ "ambig_double": false,
+ "quality": "C"
+}
