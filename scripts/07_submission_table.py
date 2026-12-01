@@ -56,7 +56,7 @@ def main():
             n.append(NOTE_EN[r["num"]])
         # 事前に定義した ambig_odd（v3 案の旗、p_odd > 0.01）。v3 は不採用なので格付けには使わず、注記だけ付ける
         if r["p_odd"] > 0.01:
-            n.append(f"the two maxima of the double-peaked fold are not significantly different (p_odd={r['p_odd']:.3f}); P/2 cannot be excluded")
+            n.append(f"the two maxima of the double-peaked fold are not significantly different (p_odd={r['p_odd']:.3g}); P/2 cannot be excluded")
         if r["n_rotations_in_arc"] < 4:
             n.append(FEW_ROT)
         if r["dP_halves_over_sigma"] > 1:

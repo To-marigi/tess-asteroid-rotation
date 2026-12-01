@@ -90,13 +90,13 @@ This paper includes data collected by the TESS mission, which are publicly avail
      Q2 品質基準 v2 と提出範囲の決め方を、結果を見る前に読んで了承した？（decisions.md には「レビューで了承」とある）
      Q3 二つの AI セッションの報告を行き来させ、食い違いを見つけて直させた？
      Q4 範囲・コミット・公開の判断は、すべてあなたがした？
-     Q5 ライトカーブの図を自分の目で見たか？ → 2026-12-01 に CCD 4 の 28 件の図を一覧で見て、4597 が弱いと指摘した。
-        カメラ 1 全体（59 件）に広げた後、新しく加わった 31 件はまだ見ていない。submission/gallery_59.html で見たら << >> を外して "59" の文にする。
-        見ないなら、28 件だけ見たと書いた現在の文のまま出す。
+     Q5 ライトカーブの図を自分の目で見たか？ → 解決済み（2026-12-01）。CCD 4 の 28 件を見て 4597 が弱いと指摘した後、
+        カメラ 1 全体に広げた 59 件も gallery_59.html で全件見て、位相が概ね波になっていることを確認した。
+        開示文は "all 59 objects" の文で確定し、28 件だけの文は消した。
      旧版にあった "I verified each reference" は事実と違うので削った（参考文献の照合は Claude がした）。 -->
 I used Claude (Anthropic; Claude Opus models) extensively in this work. Claude wrote and ran all of the analysis code. It proposed the photometry, the period search, the quality criteria and the validation design. It checked the references against Crossref, ASCL, arXiv, the publishers' pages and the IMCCE citation page, and it drafted the text of this Note.
 
-My own role was as follows. I set the goal of the project and directed the work. Before any target results were seen, I reviewed and approved the population definition, the quality criteria and the held-out validation. <<I inspected the phase-folded light curves of all 59 objects.>> I inspected the phase-folded light curves of the 28 objects on CCD 4. For the one that looked weakest, (4597), I had an additional check run in which the two halves of the data were folded separately; both halves show the same double-peaked shape. I cross-checked the reports of two separate Claude sessions against each other and had any discrepancies resolved. I made every decision on scope and on whether to publish.
+My own role was as follows. I set the goal of the project and directed the work. Before any target results were seen, I reviewed and approved the population definition, the quality criteria and the held-out validation. I inspected the phase-folded light curves of all 59 objects. For the one that looked weakest, (4597), I had an additional check run in which the two halves of the data were folded separately; both halves show the same double-peaked shape. I cross-checked the reports of two separate Claude sessions against each other and had any discrepancies resolved. I made every decision on scope and on whether to publish.
 
 My responsibility for this Note is that I judged the results fit for publication on the basis of this pre-registered, validated procedure; I have not independently re-derived every number. The code, the full census, the time-stamped decision log and the light curves are archived at <<Zenodo DOI>>, so every number can be reproduced.
 
