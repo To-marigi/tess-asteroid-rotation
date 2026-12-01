@@ -61,7 +61,7 @@ def one(num):
         a.errorbar(c1, mb1, eb1, fmt="o-", color="C2", ms=4, lw=1.5)
         a.invert_yaxis(); a.set_ylim(0.45, -0.45)
         a.set_title(f"{lab}：一山（P/2 = {P_d*12:.4f} h）で畳む")
-        fr = np.linspace(0.5, 12, 6000)
+        fr = np.linspace(0.5, max(12, 1.25 * f), 6000)   # f_lc が 12 c/d を超える天体でも枠に入るように
         amp = L.amp_spectrum(t[sel], y[sel], fr)
         a = ax[row, 2]
         a.plot(fr, amp, lw=0.7); a.axvline(f, color="r", alpha=0.4)

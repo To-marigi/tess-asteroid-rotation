@@ -10,6 +10,8 @@
 - 検証組の確かな周期では、|P − P_LCDB| / σ_P も出して、誤差の大きさが妥当かを見る（LCDB 側の誤差は無視）。
 
 出力: results/period_err_s44.csv（解析できた全天体）
+
+2026-12-01: 入力を CCD 4 の台帳からカメラ 1 全体の台帳（05_merge.py、351 天体）に広げた。計算方法は変えていない。
 """
 import json
 from pathlib import Path
@@ -21,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import lib_ast as L  # noqa: E402
 
-CENSUS = ROOT / "results" / "pop_s44_c1_d4_v17_census.csv"
+CENSUS = ROOT / "results" / "s44_cam1_ledger.csv"   # カメラ 1 全体（CCD 1〜4）
 ONE = ROOT / "results" / "one"
 OUT = ROOT / "results" / "period_err_s44.csv"
 
@@ -55,7 +57,7 @@ def fwhm(t, m, f_lc):
 
 
 def main():
-    c = pd.read_csv(CENSUS)
+    c = pd.read_csv(CENSUS, encoding="utf-8-sig")
     rows = []
     for _, r in c[c["status"] == "ok"].iterrows():
         n = int(r["num"])
@@ -71,7 +73,7 @@ def main():
         lP = r["lcdb_P"]
         rows.append(dict(
             num=n, name=r["name"], quality=r["quality"], firm=bool(r["firm"]), known=bool(r["known"]),
-            heldout=bool(r["heldout"]), arc_d=T, f_lc=f_lc, f_peak_refit=f_pk,
+            heldout=str(r["heldout"]) == "True", arc_d=T, f_lc=f_lc, f_peak_refit=f_pk,
             fwhm_f=fw, fwhm_x_T=fw * T, P_h=P, sigma_P_h=sig_P,
             dP_halves_h=dP_half, dP_halves_over_sigma=dP_half / sig_P if sig_P else np.nan,
             lcdb_P=lP, lcdb_match=r["lcdb_match"],

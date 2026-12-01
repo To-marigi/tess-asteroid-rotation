@@ -1,5 +1,5 @@
 {
-  "title": "Rotation-period candidates for 28 main-belt asteroids from TESS Sector 44 (Camera 1, CCD 4)",
+  "title": "Rotation-period candidates for 59 main-belt asteroids from TESS Sector 44 (Camera 1)",
   "upload_type": "dataset",
   "description": "<<paste the Summary, Validation and Caveats sections of submission/zenodo_description.md as HTML>>",
   "creators": [
@@ -15,5 +15,5 @@
     {"identifier": "10.3847/1538-4365/ab64f0", "relation": "references", "scheme": "doi"},
     {"identifier": "10.1016/j.icarus.2009.02.003", "relation": "references", "scheme": "doi"}
   ],
-  "notes": "Periods are candidates: held-out validation reproduced 9/10 firm periods; ~10% may be wrong (mostly by a factor of 2). 'Not previously measured' refers only to LCDB 2023-10 (U>=2) and TSSYS-EDR2."
+  "notes": "Periods are candidates: held-out validation reproduced 48/55 firm periods; ~13% may be wrong (mostly by a factor of 2; one was a binary orbital period). 'Not previously measured' refers only to LCDB 2023-10 (U>=2) and TSSYS-EDR2."
 }
