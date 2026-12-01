@@ -17,6 +17,9 @@ OUT = ROOT / "submission" / "table_s44_c1_d4_firm_unmeasured.csv"
 NOTE_EN = {
     1907: "LCDB lists P=44.0 h with U=1+ (below the U>=2 used for 'known'); ratio 0.968",
     3158: "LCDB lists P=8.0 h with no U; ratio 1.290 (not a simple harmonic)",
+    # 2026-12-01 目視確認の後に追記（decisions.md「提出 28 件の目視確認と 4597 の点検」）
+    4597: "lowest amplitude-to-noise ratio of the 28 (amp/point error = 2.1) and weakest by eye; both halves show the same double-peaked shape (r=0.90); "
+          "second half has an unexplained peak at 2.9 c/d (0.85x the main peak)",
 }
 FEW_ROT = "fewer than 4 rotations in the arc; possible alias with the mid-sector gap"
 

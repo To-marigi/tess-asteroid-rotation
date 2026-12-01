@@ -10,7 +10,7 @@ number,name,class,V_min_pred,P_h,P_err_h,amp_pp_mag,SNR,ctrl_ratio,arc_d,n_rot,s
 4354,Euclides,MB>Middle,16.6,6.519,0.015,0.44,62,0.015,24.2,89.1,44,1,4,
 4428,Khotinok,MB>Inner,16.6,100.9,3.6,0.8,107,0.032,24.2,5.8,44,1,4,
 4500,Pascal,MB>Outer,17.0,4.882,0.024,0.31,26,0.054,8.7,43.0,44,1,4,
-4597,Consolmagno,MB>Middle,17.0,8.879,0.029,0.16,19,0.041,24.1,65.1,44,1,4,
+4597,Consolmagno,MB>Middle,17.0,8.879,0.029,0.16,19,0.041,24.1,65.1,44,1,4,lowest amplitude-to-noise ratio of the 28 (amp/point error = 2.1) and weakest by eye; both halves show the same double-peaked shape (r=0.90); second half has an unexplained peak at 2.9 c/d (0.85x the main peak)
 5225,Loral,MB>Outer,16.2,71.1,1.6,0.89,134,0.015,24.1,8.1,44,1,4,
 5924,Teruo,MB>Inner,16.9,9.991,0.045,0.55,81,0.017,19.6,47.0,44,1,4,
 6769,Brokoff,MB>Inner,16.8,10.953,0.045,0.65,61,0.027,24.1,52.9,44,1,4,

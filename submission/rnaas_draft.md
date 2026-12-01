@@ -1,14 +1,21 @@
-<!-- RNAAS 草稿。1000 語以内・図表 1 つまで、を想定。投稿前に規定を確認。<<...>> は未定。 -->
+<!-- RNAAS 草稿。<<...>> は未定。
+     規定（https://journals.aas.org/research-note-preparation-guidelines/ 、2026-12-01 に確認）：
+     - 1,500 語以内。題・見出し・図表の説明文・参考文献・謝辞を含む。要旨は必須で、そのうち 150 語まで。表の中身は数えない。
+     - 図か表のどちらか 1 つだけ（両方は不可）。長い表は最初の 5〜10 行だけ載せ、全体は Zenodo などにリンクする。
+     - 単著なら一人称単数（"I"、"we" ではなく）。査読なし・言語校正なしで、提出したまま掲載される。
+     AI 利用の開示（https://journals.aas.org/author-llm-guidelines ）：
+     - 投稿時に開示が必須。使った道具と用途を書く。論文末尾の開示文として載せる例が示されている。
+     - 施行日は「この秋の新規投稿から」とあるが、正確な日付は確認できていない。 -->
 
 # Rotation Periods of 28 Main-belt Asteroids from a Complete Census of TESS Sector 44, Camera 1, CCD 4
 
-Kenichi Osaki (ORCID 0009-0003-9256-7089), <<Independent researcher, City, Country>>
+Kenichi Osaki (ORCID 0009-0003-9256-7089), Independent researcher, Nagoya, Japan
 
-## Abstract (≈60 words)
-We analyzed TESS full-frame-image photometry for a population of 131 numbered asteroids, defined in advance, that crossed Sector 44, Camera 1, CCD 4. We obtained 72 firm rotation periods. Of these, 28 are absent from LCDB (2023-10, U≥2) and TSSYS-EDR2. On a held-out validation set, 9 of 10 firm periods reproduced LCDB values.
+## Abstract
+I analyzed TESS full-frame-image photometry for a population of 131 numbered asteroids, defined in advance, that crossed Sector 44, Camera 1, CCD 4. I obtained 72 firm rotation periods. Of these, 28 are absent from LCDB (2023-10, U≥2) and TSSYS-EDR2. On a held-out validation set, 9 of 10 firm periods reproduced LCDB values.
 
 ## 1. Introduction
-TESS full-frame images record thousands of asteroids with nearly continuous coverage over ∼25 days (Pál et al. 2020; McNeill et al. 2023). Large-scale surveys extract many periods, but their completeness and error rates are hard to judge for a particular field. We report a small census that is complete for its field: we fixed the population, the quality criteria and the definition of "known" before examining the target light curves, and we report the outcome for every object.
+TESS full-frame images record thousands of asteroids with nearly continuous coverage over ∼25 days (Pál et al. 2020; McNeill et al. 2023). Large-scale surveys extract many periods, but their completeness and error rates are hard to judge for a particular field. I report a small census that is complete for its field. I fixed the population, the quality criteria and the definition of "known" before examining the target light curves, and I report the outcome for every object.
 
 ## 2. Population and data
 The population consists of all numbered asteroids that satisfied both conditions below at one or more daily epochs between 2021-10-12 and 2021-11-06:
@@ -20,12 +27,12 @@ This gives 131 objects. TESScut (Brasseur et al. 2019) confirmed 130 of them, an
 ## 3. Method
 For each object:
 1. **Photometry.**
-   - We subtracted a per-pixel median template built from frames in which the asteroid was more than 3 px away.
-   - We removed a local annulus background (3.5–7 px).
-   - We measured flux in a 2-px aperture.
+   - I subtracted a per-pixel median template built from frames in which the asteroid was more than 3 px away.
+   - I removed a local annulus background (3.5–7 px).
+   - I measured flux in a 2-px aperture.
 2. **Geometry.** Magnitudes were corrected for 5 log(rΔ), and times for light travel, using JPL Horizons ephemerides for the TESS vantage point. Slow trends were removed with a quadratic in time.
 3. **Period.**
-   - We searched the amplitude spectrum for the light-curve frequency f. The rotation period is taken as P = 2/f, assuming a double-peaked light curve.
+   - I searched the amplitude spectrum for the light-curve frequency f. The rotation period is taken as P = 2/f, assuming a double-peaked light curve.
    - Four control apertures at ±6 px reject peaks that also appear in the background.
 4. **Grade A** requires all of:
    - S/N ≥ 8
@@ -34,16 +41,16 @@ For each object:
    - P is shorter than half the observed arc
 5. **Firm period.** Grade A, and no competing peak at f/2 or 2f exceeding half the main peak's height.
 
-We tuned the criteria on 23 LCDB U=3 objects. We then fixed them before analyzing a held-out validation set: the 15 other U=3 objects in the population.
+I tuned the criteria on 23 LCDB U=3 objects. I then fixed them before analyzing a held-out validation set: the 15 other U=3 objects in the population.
 
 ## 4. Results
-Of the 128 analyzed objects, 79 received grade A and 72 have firm periods. Of the firm periods, 44 belong to objects that are "known", meaning LCDB U≥2 or TSSYS-EDR2 (Takács et al. 2025); 63 of the 131 objects are known in total. All 44 have LCDB entries. Our periods agree with LCDB within 1% for 37 of them. Of the other 7, (1146) is a factor-of-2 error (see below). The remaining 6 disagree without a simple harmonic relation, and all 6 are LCDB entries with U=2 (including 2− and 2+). The remaining **28** are listed in Table 1 and archived at <<Zenodo DOI>>.
+Of the 128 analyzed objects, 79 received grade A and 72 have firm periods. Of the firm periods, 44 belong to objects that are "known", meaning LCDB U≥2 (Warner et al. 2009) or TSSYS-EDR2 (Takács et al. 2025); 63 of the 131 objects are known in total. All 44 have LCDB entries. My periods agree with LCDB within 1% for 37 of them. Of the other 7, (1146) is a factor-of-2 error (see below). The remaining 6 disagree without a simple harmonic relation, and all 6 are LCDB entries with U=2 (including 2− and 2+). The remaining **28** are listed in Table 1 and archived at <<Zenodo DOI>>.
 
-**Validation.** On the held-out set, firm periods agreed with LCDB within 1% for 9 of 10 objects. The single failure, (1146) Biarmia, came out at twice the LCDB period: a single-peaked light curve that our double-peaked default misassigned. We therefore expect ∼10% of the 28 periods to be in error, predominantly by a factor of 2.
+**Validation.** On the held-out set, firm periods agreed with LCDB within 1% for 9 of 10 objects. The single failure, (1146) Biarmia, came out at twice the LCDB period: a single-peaked light curve that my double-peaked default misassigned. I therefore expect ∼10% of the 28 periods to be in error, predominantly by a factor of 2.
 
 **Notes on individual objects.**
-- (1907) Rudneva: LCDB lists 44.0 h at U=1+; we find 42.6 ± 1.2 h.
-- (3158) Anga: LCDB lists 8.0 h with no U; we find 10.32 ± 0.37 h.
+- (1907) Rudneva: LCDB lists 44.0 h at U=1+; I find 42.6 ± 1.2 h.
+- (3158) Anga: LCDB lists 8.0 h with no U; I find 10.32 ± 0.37 h.
 - (2538), (3993) and (25644): fewer than 4 rotations fit within the arc, so their periods may be aliased with the mid-sector gap.
 
 ## 5. Caveats
@@ -56,13 +63,29 @@ Of the 128 analyzed objects, 79 received grade A and 72 have firm periods. Of th
   - As an independent check, the periods from the two halves of the data agree within σP for 27 of the 28 objects. (20736) is the exception at 2.3σ.
   - The uncertainty method was chosen after the periods had been measured.
 
-**Table 1.** Number, name, P (h), σP (h), peak-to-peak amplitude (mag), S/N, observed arc (d), and notes. (From `table_s44_c1_d4_firm_unmeasured.csv`.)
+<!-- 図か表はどちらか 1 つだけ。表にする場合、ノートには最初の 5〜10 行だけを載せ、全 28 行は Zenodo に置く。図にする場合（28 天体の位相畳み込み図、または検証組の P 対 P_LCDB）は、この表の節を図の説明文に差し替える。どちらにするかは未定。 -->
+**Table 1.** Number, name, P (h), σP (h), peak-to-peak amplitude (mag), S/N, observed arc (d), and notes. The first rows are shown; the full table is archived at <<Zenodo DOI>>. (From `table_s44_c1_d4_firm_unmeasured.csv`.)
 
 ## Acknowledgments
-This paper includes data collected by the TESS mission, which are publicly available from MAST. We used TESScut, JPL Horizons, SkyBoT and tess-point. Code and the full census of 131 objects: <<GitHub URL / Zenodo DOI>>. <<State AI-assistance disclosure per journal policy.>>
+This paper includes data collected by the TESS mission, which are publicly available from MAST. I used TESScut, JPL Horizons, SkyBoT and tess-point. The code and the full census of 131 objects are available at <<GitHub URL / Zenodo DOI>>.
+
+## AI disclosure
+<!-- 下書き v2（2026-12-01）。AI がしたことと著者がしたことを書き分けた。
+     著者への確認（Yes なら残す。No なら該当する文を消すか直す）：
+     Q1 解析の目的と「新発見をゴールにしない」という方針は、あなたが決めた？
+     Q2 品質基準 v2 と提出範囲の決め方を、結果を見る前に読んで了承した？（decisions.md には「レビューで了承」とある）
+     Q3 二つの AI セッションの報告を行き来させ、食い違いを見つけて直させた？
+     Q4 範囲・コミット・公開の判断は、すべてあなたがした？
+     Q5 ライトカーブの図を自分の目で見たか？ → 2026-12-01 に 28 件の図を一覧で見て、4597 が弱いと指摘した。それを受けて "I inspected ..." の一文を足した（事実と違えば消す）。
+     旧版にあった "I verified each reference" は事実と違うので削った（参考文献の照合は Claude がした）。 -->
+I used Claude (Anthropic; Claude Opus models) extensively in this work. Claude wrote and ran all of the analysis code. It proposed the photometry, the period search, the quality criteria and the validation design. It checked the references against Crossref, ASCL, arXiv, the publishers' pages and the IMCCE citation page, and it drafted the text of this Note.
+
+My own role was as follows. I set the goal of the project and directed the work. Before any target results were seen, I reviewed and approved the population definition, the quality criteria and the held-out validation. I inspected the phase-folded light curves of all 28 objects. For the one that looked weakest, (4597), I had an additional check run in which the two halves of the data were folded separately; both halves show the same double-peaked shape. I cross-checked the reports of two separate Claude sessions against each other and had any discrepancies resolved. I made every decision on scope and on whether to publish.
+
+My responsibility for this Note is that I judged the results fit for publication on the basis of this pre-registered, validated procedure; I have not independently re-derived every number. The code, the full census, the time-stamped decision log and the light curves are archived at <<Zenodo DOI>>, so every number can be reproduced.
 
 ## References
-<!-- 2026-11-30 照合。[確認済] は Crossref・ASCL・arXiv で確認。[未確認] は ADS が応答せず Crossref が回数制限で、まだ確認できていないもの。 -->
+<!-- 2026-11-30 照合。7 件すべて確認済み。 -->
 - [確認済：IMCCE の SkyBoT 公式ページの「How to cite SkyBoT」。著者・巻・頁は Berthier+2016 MNRAS 458, 3394 の参考文献欄とも一致。ADS 本体は応答せず] Berthier, J., Vachier, F., Thuillot, W., et al. 2006, in ASP Conf. Ser. 351, Astronomical Data Analysis Software and Systems XV, ed. C. Gabriel et al. (San Francisco, CA: ASP), 367 ("SkyBoT, a new VO service to identify Solar System objects")
 - [確認済] Brasseur, C. E., Phillip, C., Fleming, S. W., Mullally, S. E., & White, R. L. 2019, Astrocut: Tools for creating cutouts of TESS images, Astrophysics Source Code Library, ascl:1905.007
 - [確認済] Burke, C. J., Levine, A., Fausnaugh, M., et al. 2020, TESS-Point: High precision TESS pointing tool, Astrophysics Source Code Library, ascl:2003.001
