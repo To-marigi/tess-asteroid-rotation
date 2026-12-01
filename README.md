@@ -6,9 +6,9 @@ gaia-dr4-cluster と同じ流儀で、母集団を結果を見る前に決め、
 天文の素人が、公開データと AI（Claude）を使って遊びで進めているもの。
 
 ## 母集団（固定済み）
-「TESS セクター 44・カメラ 1・CCD 4（2021-10-12〜11-06、10 分ケイデンス、黄緯 −11.5〜0°）について、
-1 日ごとの各時刻で SkyBoT の予報位置が CCD 上にあり、そのとき予報 V≤17 だった番号付き小惑星の全件」＝ **131 天体**
-（TESScut で確定 130）。定義と経緯は `notes/decisions.md`。
+「TESS セクター 44・カメラ 1（CCD 1〜4。2021-10-12〜11-06、10 分ケイデンス、黄道沿い、衝に近い RA 40〜65°付近）について、
+CCD ごとに、1 日ごとの各時刻で SkyBoT の予報位置が CCD 上にあり、そのとき予報 V≤17 だった番号付き小惑星の全件」の和集合＝ **367 天体**
+（TESScut で確定 361）。CCD 4 を先に決めて解析し、CCD 1〜3 は結果を見る前に同じ定義で追加した。定義と経緯は `notes/decisions.md`。
 
 ## 手順
 | スクリプト | 中身 |
@@ -18,34 +18,44 @@ gaia-dr4-cluster と同じ流儀で、母集団を結果を見る前に決め、
 | `02_one.py` | 1 天体 × 1 セクターの解析。品質 A/B/C/N と P/2P の曖昧フラグ（基準 v2） |
 | `03_population.py` | 母集団の列挙（SkyBoT × tess-point、TESScut で確定） |
 | `04_census.py` | 全件の解析と台帳。LCDB との比較、検証組の再現率、列挙数からの内訳 |
+| `05_merge.py` | CCD ごとの母集団・台帳の統合（番号で重複を除く） |
 
 ```
 python scripts/01_lcdb.py
-python scripts/03_population.py 44 1 4 --vmax 17
-python scripts/04_census.py data/practice_s44_u3.csv 44 --plot                       # 練習台
-python scripts/04_census.py data/pop_s44_c1_d4_v17.csv 44 --plot --heldout-exclude data/practice_s44_u3.csv   # 本番
+python scripts/03_population.py 44 1 4 --vmax 17                     # CCD 1〜3 も同じ
+python scripts/04_census.py data/practice_s44_u3.csv 44 --plot        # 練習台
+python scripts/04_census.py data/pop_s44_c1_d4_v17.csv 44 --plot --heldout-exclude data/practice_s44_u3.csv
+python scripts/05_merge.py pop data/pop_s44_c1_d1_v17.csv data/pop_s44_c1_d2_v17.csv data/pop_s44_c1_d3_v17.csv --out data/pop_s44_c1_d123_v17.csv
+python scripts/04_census.py data/pop_s44_c1_d123_v17.csv 44 --plot --heldout-exclude data/practice_s44_u3.csv data/pop_s44_c1_d4_v17.csv
+python scripts/05_merge.py ledger results/pop_s44_c1_d4_v17_census.csv results/pop_s44_c1_d123_v17_census.csv --pops data/pop_s44_c1_d?_v17.csv --out results/s44_cam1_ledger.csv
 ```
 
-## 結果（2026-11-30、基準 v2）
+## 結果（2026-12-01、基準 v2、カメラ 1 全体）
 | 段階 | 数 |
 |---|---|
-| 列挙 | 131（TESScut で確定 130） |
-| 切り出し不能 | 3 |
-| 解析 | 128（A 79 / B 37 / C 11 / N 1） |
-| 確かな周期（A かつ P/2P の曖昧フラグなし） | 72 |
-| 既知（LCDB 2023-10 で U≥2、または TSSYS-EDR2） | 63 |
-| **確かな周期で、既知でない** | **28** → `results/s44_c1_d4_firm_unmeasured.csv` |
+| 列挙（4 CCD の和集合） | 367（TESScut で確定 361） |
+| TESScut 上はセクター外 | 3 |
+| 切り出し不能 | 12 |
+| コマ不足 | 1 |
+| 解析 | 351（A 199 / B 114 / C 36 / N 2） |
+| 確かな周期（A かつ P/2P の曖昧フラグなし） | 182 |
+| 既知（LCDB 2023-10 で U≥2、または TSSYS-EDR2） | 206 |
+| **確かな周期で、既知でない** | **59** → `results/s44_cam1_firm_unmeasured.csv` |
 
-- 台帳（全 131 行）：`results/pop_s44_c1_d4_v17_census.csv`。
-- 28 天体には 1 割前後の取り違え（主に 2 倍）が混ざりうる（下の検証の正答率から）。備考列に、LCDB の低信頼の周期との比較と、4 回転未満の遅い天体への注意がある。
+- 台帳（全 367 行）：`results/s44_cam1_ledger.csv`。CCD 4 だけの版（131 行、28 天体）は `results/pop_s44_c1_d4_v17_census.csv` と `results/s44_c1_d4_firm_unmeasured.csv`。
+- 59 天体には 1 割強の取り違え（主に 2 倍。連星の相互食の公転周期を拾う例もある）が混ざりうる（下の検証の正答率から）。
 
 ## 検証
 - 練習台（LCDB U=3 の 24 天体、基準作りに使用）：再現（|P/P_LCDB−1|<1%）20/23。
-- 検証組（練習台に入っていない U=3 の 15 天体、基準 v2 を固定してから解析）：全体 11/15、品質 A 10/11、**確かな周期 9/10**。外れは 2 倍の周期を拾った 1146 Biarmia。
+- 検証組 1（CCD 4、練習台に入っていない U=3 の 15 天体、基準 v2 を固定してから解析）：品質 A 10/11、確かな周期 9/10。
+- 検証組 2（CCD 1〜3、練習台にも CCD 4 の母集団にもいない U=3 の 74 天体、解析 67）：品質 A 43/51、確かな周期 39/45。
+- **確かな周期の正答率：合わせて 48/55 = 87%**。外れは 2 倍が 4、連星 7393 の公転周期（Warner & Skiff 2019 の 39.42 h と 0.15% で一致）が 1、理由不明の差が 2。
+- 保留していた判定基準 v3（奇数次の調和の検定）は、検証組 2 で事前に決めた採用条件を満たさず、不採用。
 
 ## 限界
 - 「未測定」は LCDB 2023-10 版（U≥2）と TSSYS-EDR2（Takács+2025）の 44 天体に無い、という意味に限る。TSSYS の全データ（S42–46 を含む）は未公開。
-- TESS 単独では一山／二山の取り違えが起きる（練習台の 4150）。曖昧フラグの立つものは「確かな周期」に数えない。
+- TESS 単独では一山／二山の取り違えが起きる。曖昧フラグの立つものは「確かな周期」に数えないが、フラグで拾えない 2 倍もある（検証で 4 件）。
+- 連星の相互食があると、自転ではなく公転の周期を拾うことがある。
 - 自転周期が観測の弧の半分を超えるものは A にしない。
 
 ## データの出どころ
