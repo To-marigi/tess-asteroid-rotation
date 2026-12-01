@@ -3,7 +3,7 @@
   "upload_type": "dataset",
   "description": "<<paste the Summary, Validation and Caveats sections of submission/zenodo_description.md as HTML>>",
   "creators": [
-    {"name": "<<Family, Given>>", "affiliation": "<<Independent>>", "orcid": "<<optional>>"}
+    {"name": "Osaki, Kenichi", "affiliation": "Independent", "orcid": "0009-0003-9256-7089"}
   ],
   "keywords": ["asteroids", "rotation periods", "TESS", "light curves", "main belt", "photometry"],
   "license": "cc-by-4.0",

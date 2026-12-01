@@ -2,7 +2,7 @@
 
 # Rotation Periods of 28 Main-belt Asteroids from a Complete Census of TESS Sector 44, Camera 1, CCD 4
 
-<<Author>>, <<Independent researcher, City, Country>>
+Kenichi Osaki (ORCID 0009-0003-9256-7089), <<Independent researcher, City, Country>>
 
 ## Abstract (≈60 words)
 We analyzed TESS full-frame-image photometry for a population of 131 numbered asteroids, defined in advance, that crossed Sector 44, Camera 1, CCD 4. We obtained 72 firm rotation periods. Of these, 28 are absent from LCDB (2023-10, U≥2) and TSSYS-EDR2. On a held-out validation set, 9 of 10 firm periods reproduced LCDB values.
@@ -37,7 +37,7 @@ For each object:
 We tuned the criteria on 23 LCDB U=3 objects. We then fixed them before analyzing a held-out validation set: the 15 other U=3 objects in the population.
 
 ## 4. Results
-Of the 128 analyzed objects, 79 received grade A and 72 have firm periods. Of the firm periods, 44 belong to objects that are "known", meaning LCDB U≥2 or TSSYS-EDR2 (Takács et al. 2025); 63 of the 131 objects are known in total. The remaining **28** are listed in Table 1 and archived at <<Zenodo DOI>>.
+Of the 128 analyzed objects, 79 received grade A and 72 have firm periods. Of the firm periods, 44 belong to objects that are "known", meaning LCDB U≥2 or TSSYS-EDR2 (Takács et al. 2025); 63 of the 131 objects are known in total. All 44 have LCDB entries. Our periods agree with LCDB within 1% for 37 of them. Of the other 7, (1146) is a factor-of-2 error (see below). The remaining 6 disagree without a simple harmonic relation, and all 6 are LCDB entries with U=2 (including 2− and 2+). The remaining **28** are listed in Table 1 and archived at <<Zenodo DOI>>.
 
 **Validation.** On the held-out set, firm periods agreed with LCDB within 1% for 9 of 10 objects. The single failure, (1146) Biarmia, came out at twice the LCDB period: a single-peaked light curve that our double-peaked default misassigned. We therefore expect ∼10% of the 28 periods to be in error, predominantly by a factor of 2.
 
@@ -63,7 +63,7 @@ This paper includes data collected by the TESS mission, which are publicly avail
 
 ## References
 <!-- 2026-11-30 照合。[確認済] は Crossref・ASCL・arXiv で確認。[未確認] は ADS が応答せず Crossref が回数制限で、まだ確認できていないもの。 -->
-- [未確認：巻・頁は Berthier+2016 MNRAS 458, 3394 の参考文献欄とだけ一致。題名は未確認] Berthier, J., Vachier, F., Thuillot, W., et al. 2006, in ASP Conf. Ser. 351, Astronomical Data Analysis Software and Systems XV, 367 (SkyBoT)
+- [確認済：IMCCE の SkyBoT 公式ページの「How to cite SkyBoT」。著者・巻・頁は Berthier+2016 MNRAS 458, 3394 の参考文献欄とも一致。ADS 本体は応答せず] Berthier, J., Vachier, F., Thuillot, W., et al. 2006, in ASP Conf. Ser. 351, Astronomical Data Analysis Software and Systems XV, ed. C. Gabriel et al. (San Francisco, CA: ASP), 367 ("SkyBoT, a new VO service to identify Solar System objects")
 - [確認済] Brasseur, C. E., Phillip, C., Fleming, S. W., Mullally, S. E., & White, R. L. 2019, Astrocut: Tools for creating cutouts of TESS images, Astrophysics Source Code Library, ascl:1905.007
 - [確認済] Burke, C. J., Levine, A., Fausnaugh, M., et al. 2020, TESS-Point: High precision TESS pointing tool, Astrophysics Source Code Library, ascl:2003.001
 - [確認済：Crossref と IOP の論文ページ] McNeill, A., Gowanlock, M., Mommert, M., et al. 2023, AJ, 166, 152, doi:10.3847/1538-3881/acf194

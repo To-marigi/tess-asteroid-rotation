@@ -17,5 +17,5 @@ I would be grateful for guidance on three points:
 Thank you for maintaining these resources.
 
 Best regards,
-<<Name>>
+Kenichi Osaki
 <<Contact>>

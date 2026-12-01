@@ -1,6 +1,6 @@
 # Rotation-period candidates for 28 main-belt asteroids from TESS Sector 44 (Camera 1, CCD 4)
 
-**Authors:** <<NAME>> (independent / amateur)
+**Authors:** Kenichi Osaki (independent / amateur; ORCID 0009-0003-9256-7089)
 **Version:** <<v1.0>> · **Code:** <<GitHub URL + tag>> · **License:** <<CC-BY-4.0 for data, MIT for code>>
 
 ## Summary
@@ -11,6 +11,7 @@ The sample is complete for a population defined before any light curve was exami
 ## Method (short)
 - We made TESScut moving-target cutouts (21×21 px). From each we subtracted a per-pixel median template built from frames when the asteroid was elsewhere, removed a local annulus background, and measured flux in a 2-px aperture.
 - We used JPL Horizons ephemerides from the TESS vantage point to correct for distance and light-time.
+- Before the period search, slow trends (phase angle, etc.) were removed by subtracting a quadratic in time.
 - We searched the amplitude spectrum for the light-curve frequency. The rotation period is taken as double-peaked by default.
 - Four control apertures at ±6 px guard against signals that come from the background rather than the asteroid.
 - Quality grades are A/B/C/N. A "firm" period is grade A with no P/2 or 2P ambiguity flag. Grade A requires all of the following:
@@ -24,6 +25,8 @@ The sample is complete for a population defined before any light curve was exami
 Held-out set: the 15 objects in the population that have LCDB U=3 periods and were not used to tune the criteria. For these we counted agreement to within 1%:
 - firm periods: **9 of 10** reproduced. The one miss, (1146) Biarmia, came out at twice the LCDB period.
 - all grades: 11 of 15 reproduced.
+
+For a broader but weaker comparison, take all 44 firm periods whose objects have an LCDB entry with U≥2: 37 agree within 1%, 1 is a factor of 2 off, and 6 disagree. All 6 disagreements are LCDB U=2 entries.
 
 **Users should therefore expect roughly 10% of the 28 periods to be wrong, mainly by a factor of 2.**
 
@@ -44,6 +47,7 @@ Held-out set: the 15 objects in the population that have LCDB U=3 periods and we
   - `t`: light-time-corrected BTJD (JD − 2457000)
   - `m`: reduced instrumental TESS-band magnitude with an arbitrary zero point
   - `merr`: magnitude uncertainty
+  - The archived `m` is **before** the quadratic detrending. To reproduce the period search, subtract a quadratic in time first.
 - `notes/decisions.md`: the decision log, with timestamps showing which choices were made before and after results were seen.
 
 ## Data sources
