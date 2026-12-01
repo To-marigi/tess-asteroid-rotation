@@ -44,7 +44,11 @@ def merge_pop(files, out):
 
 def merge_ledger(censuses, pops, out):
     L = pd.concat([pd.read_csv(c) for c in censuses], ignore_index=True)
+    # 検証組の列は台帳ごとに定義が違う（CCD 1〜3 では CCD 4 の母集団を除く）。どれかで検証組なら True にする
+    held_any = L.groupby("num")["heldout"].apply(lambda s: s.astype(str).eq("True").any()) if "heldout" in L else None
     L = L.drop_duplicates("num", keep="last").set_index("num")
+    if held_any is not None:
+        L["heldout"] = held_any.reindex(L.index).fillna(False)
     # TESScut が「このセクターを通っていない」と返したものは解析の失敗ではないので、独立の区分にする（ラベルの付け替えのみ）
     nc = (L["status"] == "error") & L["note"].astype(str).str.contains("does not cross requested sectors")
     L.loc[nc, "status"] = "tesscut_not_crossing"
