@@ -1,7 +1,7 @@
-"""提出する天体（カメラ 1 全体の 59 天体。2026-12-01 に 28 から広げた）の図を 1 ページに並べる（目で確かめる用）。
+"""提出する天体（カメラ 1 全体で、照合したどのカタログにも周期が無いもの。28 → 59 → 16 と変わった）の図を 1 ページに並べる（目で確かめる用）。
 
 入力: submission/table_s44_cam1_firm_unmeasured.csv、results/one/plots/<num>_s0044.png
-出力: submission/gallery_59.html（画像を base64 で埋め込んだ 1 ファイル。どこで開いても表示される）
+出力: submission/gallery_<件数>.html（画像を base64 で埋め込んだ 1 ファイル。どこで開いても表示される）
 """
 from pathlib import Path
 import base64
@@ -10,7 +10,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 TAB = ROOT / "submission" / "table_s44_cam1_firm_unmeasured.csv"
-OUT = ROOT / "submission" / "gallery_59.html"
+OUT_DIR = ROOT / "submission"
 
 
 def main():
@@ -51,6 +51,7 @@ img{{width:100%;height:auto;background:#fff;border-radius:4px}}
 <nav>{toc}</nav>
 {''.join(cards)}
 </body></html>"""
+    OUT = OUT_DIR / f"gallery_{len(t)}.html"
     OUT.write_text(page, encoding="utf-8")
     print(f"{len(t)} figures -> {OUT}")
 

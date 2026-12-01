@@ -15,11 +15,11 @@
    "N": 2
   },
   "n_firm": 124,
-  "n_firm_unknown": 36,
+  "n_firm_unknown": 27,
   "n_firm_v3": 108,
-  "n_firm_v3_unknown": 30,
-  "n_AB_unknown": 80,
-  "n_known": 157
+  "n_firm_v3_unknown": 22,
+  "n_AB_unknown": 69,
+  "n_known": 169
  },
  "heldout": {
   "n_heldout_enumerated": 74,
@@ -57,6 +57,20 @@
    "n": 6,
    "same": 4,
    "not_same": 2
+  },
+  "missed_by_lcdb_parse": {
+   "n_enumerated": 3,
+   "n_analyzed": 3,
+   "nums": [
+    114,
+    2827,
+    3099
+   ],
+   "reproduced_same_1pct": 3,
+   "firm": {
+    "n": 2,
+    "same": 2
+   }
   }
  },
  "n": 260,
@@ -87,7 +101,7 @@
   [
    "A",
    "same",
-   82
+   91
   ],
   [
    "B",
@@ -102,12 +116,12 @@
   [
    "B",
    "same",
-   11
+   13
   ],
   [
    "C",
    "other",
-   6
+   7
   ],
   [
    "C",
@@ -120,5 +134,5 @@
    1
   ]
  ],
- "created": "2026-12-01T21:27:29"
+ "created": "2026-12-01T23:06:14"
 }

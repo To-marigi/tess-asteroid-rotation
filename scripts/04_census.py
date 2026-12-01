@@ -53,6 +53,8 @@ def main():
     ap.add_argument("--workers", type=int, default=2); ap.add_argument("--plot", action="store_true")
     ap.add_argument("--only-lcdb-u3", action="store_true"); ap.add_argument("--limit", type=int)
     ap.add_argument("--heldout-exclude", nargs="+", help="除外する番号の CSV（num 列、複数可）。どれにも無い LCDB U=3 を検証組として再現率を数える")
+    ap.add_argument("--heldout-prereg", help="事前に数えた検証組（num 列）。与えると heldout はこの顔ぶれに固定し、"
+                    "規則には当たるがこの顔ぶれに無い天体を heldout_missed とする（2026-12-01、LCDB の読み漏れの訂正用）")
     a = ap.parse_args()
     pop = pd.read_csv(a.pop)
     lc = pd.read_csv(ROOT / "data/lcdb_summary.csv", low_memory=False)
@@ -108,6 +110,12 @@ def main():
         C["heldout"] = (C["lcdb_Unum"] == 3) & ~C["num"].astype(int).isin(prac)
     else:
         C["heldout"] = False
+    C["heldout_missed"] = False
+    if a.heldout_prereg:
+        pre = set(pd.read_csv(a.heldout_prereg)["num"].astype(int))
+        rule = C["heldout"].copy()
+        C["heldout"] = rule & C["num"].astype(int).isin(pre)
+        C["heldout_missed"] = rule & ~C["num"].astype(int).isin(pre)
     out = ROOT / f"results/{stem}_census.csv"
     C.to_csv(out, index=False)
     ok = C["status"] == "ok"
@@ -136,6 +144,11 @@ def main():
                        removed_by_odd=dict(n=int((H["firm"] & H["ambig_odd"]).sum()),
                                            same=int((H["firm"] & H["ambig_odd"] & (H["lcdb_match"] == "same")).sum()),
                                            not_same=int((H["firm"] & H["ambig_odd"] & (H["lcdb_match"] != "same")).sum())))
+        M = C[C["heldout_missed"] & ok]
+        heldout["missed_by_lcdb_parse"] = dict(n_enumerated=int(C["heldout_missed"].sum()), n_analyzed=len(M),
+                                               nums=[int(x) for x in C.loc[C["heldout_missed"], "num"]],
+                                               reproduced_same_1pct=int((M["lcdb_match"] == "same").sum()),
+                                               firm=dict(n=int(M["firm"].sum()), same=int((M["firm"] & (M["lcdb_match"] == "same")).sum())))
     meta = dict(pop=a.pop, sector=a.sector, breakdown=breakdown, heldout=heldout, n=len(C), status=C["status"].value_counts(dropna=False).to_dict(),
                 quality=C["quality"].value_counts(dropna=False).to_dict(),
                 lcdb_match_by_quality=C.groupby(["quality", "lcdb_match"]).size().reset_index().values.tolist(),

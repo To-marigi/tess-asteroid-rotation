@@ -5,7 +5,7 @@
 - f_lc から 3/T（T は半分の長さ）以内、f_lc/2 と 2f_lc の周り 3/T 以内は除く。
 - 比が 0.8 以上の天体には、07_submission_table.py が表の備考に書く（4597 は 09 での点検に基づく個別の注記があるので除く）。
 
-入力: submission/table_s44_cam1_firm_unmeasured.csv、results/one/<num>_s0044.json / _lc.csv
+入力: results/s44_cam1_firm_unmeasured.csv（LCDB・EDR2 に無い確かな周期。2026-12-01 の LCDB 訂正後は 47 件）、results/one/<num>_s0044.json / _lc.csv
 出力: results/checks/half_peaks.csv
 """
 import sys, json
@@ -17,13 +17,13 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import lib_ast as L  # noqa: E402
 
-TAB = ROOT / "submission" / "table_s44_cam1_firm_unmeasured.csv"
+TAB = ROOT / "results" / "s44_cam1_firm_unmeasured.csv"
 OUT = ROOT / "results" / "checks" / "half_peaks.csv"
 
 
 def main():
     rows = []
-    for n in pd.read_csv(TAB)["number"]:
+    for n in pd.read_csv(TAB, encoding="utf-8-sig")["num"]:
         js = json.loads((ROOT / "results" / "one" / f"{n}_s0044.json").read_text(encoding="utf-8"))
         lc = pd.read_csv(ROOT / "results" / "one" / f"{n}_s0044_lc.csv")
         t, m = lc["t"].values, lc["m"].values

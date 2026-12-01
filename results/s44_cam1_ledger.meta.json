@@ -23,9 +23,9 @@
   "N": 2
  },
  "n_firm": 182,
- "n_known": 206,
- "n_firm_unknown": 59,
- "n_firm_v3_unknown": 52,
+ "n_known": 222,
+ "n_firm_unknown": 47,
+ "n_firm_v3_unknown": 41,
  "firm_unmeasured_file": "results\\s44_cam1_firm_unmeasured.csv",
- "created": "2026-12-01T22:27:41"
+ "created": "2026-12-01T23:06:26"
 }

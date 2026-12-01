@@ -1,19 +1,51 @@
 {
-  "title": "Rotation-period candidates for 59 main-belt asteroids from TESS Sector 44 (Camera 1)",
+  "title": "Rotation periods from a complete census of TESS Sector 44, Camera 1: 16 new firm periods and 31 cross-checked against other catalogues",
   "upload_type": "dataset",
   "description": "<<paste the Summary, Validation and Caveats sections of submission/zenodo_description.md as HTML>>",
   "creators": [
-    {"name": "Osaki, Kenichi", "affiliation": "Independent", "orcid": "0009-0003-9256-7089"}
+    {
+      "name": "Osaki, Kenichi",
+      "affiliation": "Independent",
+      "orcid": "0009-0003-9256-7089"
+    }
   ],
-  "keywords": ["asteroids", "rotation periods", "TESS", "light curves", "main belt", "photometry"],
+  "keywords": [
+    "asteroids",
+    "rotation periods",
+    "TESS",
+    "light curves",
+    "main belt",
+    "photometry"
+  ],
   "license": "cc-by-4.0",
   "version": "<<v1.0>>",
   "language": "eng",
   "related_identifiers": [
-    {"identifier": "<<GitHub repository URL>>", "relation": "isSupplementTo", "scheme": "url"},
-    {"identifier": "10.1088/1538-3873/adc0c1", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.3847/1538-4365/ab64f0", "relation": "references", "scheme": "doi"},
-    {"identifier": "10.1016/j.icarus.2009.02.003", "relation": "references", "scheme": "doi"}
+    {
+      "identifier": "<<GitHub repository URL>>",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1088/1538-3873/adc0c1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3847/1538-4365/ab64f0",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.icarus.2009.02.003",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1051/0004-6361/200912693",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ],
-  "notes": "Periods are candidates: held-out validation reproduced 48/55 firm periods; ~13% may be wrong (mostly by a factor of 2; one was a binary orbital period). 'Not previously measured' refers only to LCDB 2023-10 (U>=2) and TSSYS-EDR2."
+  "notes": "Held-out validation reproduced 48/55 firm periods; ~13% may be wrong (mostly by a factor of 2; one was a binary orbital period). 'New' means no period was found in LCDB 2023-10 (U>=2), TSSYS-EDR2, DAMIT, SsODNet or the 28 VizieR tables listed in the description."
 }

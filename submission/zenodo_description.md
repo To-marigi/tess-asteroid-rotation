@@ -1,12 +1,15 @@
-# Rotation-period candidates for 59 main-belt asteroids from TESS Sector 44, Camera 1
+# Rotation periods from a complete census of TESS Sector 44, Camera 1: 16 new firm periods and 31 cross-checked against other catalogues
 
 **Authors:** Kenichi Osaki (independent / amateur; ORCID 0009-0003-9256-7089)
 **Version:** <<v1.0>> · **Code:** <<GitHub URL + tag>> · **License:** <<CC-BY-4.0 for data, MIT for code>>
 
 ## Summary
-I give rotation periods for 59 numbered main-belt asteroids. For each one I found no rotation period with quality U≥2 in the Asteroid Lightcurve Database (LCDB, 2023-10-01 release), and the object is not among the 44 objects in TSSYS-EDR2 (Takács et al. 2025). The periods come from TESS Full-Frame Images of Sector 44 (2021-10-12 to 2021-11-06, 10-min cadence), Camera 1 (CCDs 1–4).
+I give rotation periods for every numbered asteroid that SkyBoT predicts to fall on TESS Sector 44, Camera 1 (CCDs 1–4) with V≤17 on at least one daily epoch. The data are TESS Full-Frame Images, 2021-10-12 to 2021-11-06, at 10-min cadence. The population was defined before any light curve was examined. It contains 367 objects; 351 were analysed, and 182 have firm periods. Every object is recorded in the census, with the outcome for each.
 
-The sample is complete for a population defined before any light curve was examined: every numbered asteroid that SkyBoT predicts to fall on Camera 1 with V≤17 on at least one daily epoch. That gives 367 objects, of which 351 were analysed. Every object is recorded in the census, with the outcome for each.
+The firm periods fall into three groups:
+- 135 belong to objects with a period of quality U≥2 in the Asteroid Lightcurve Database (LCDB, 2023-10-01 release).
+- 31 are absent from LCDB and TSSYS-EDR2 (Takács et al. 2025) but have a period in another catalogue I checked (`table_s44_cam1_firm_other_catalogs.csv`).
+- **16 have no period in any catalogue I checked** (`table_s44_cam1_firm_unmeasured.csv`).
 
 ## Method (short)
 - I made TESScut moving-target cutouts (21×21 px). From each I subtracted a per-pixel median template built from frames when the asteroid was elsewhere, removed a local annulus background, and measured flux in a 2-px aperture.
@@ -22,7 +25,7 @@ The sample is complete for a population defined before any light curve was exami
 - The criteria were tuned on 23 LCDB U=3 objects and fixed before the held-out validation sets were analysed.
 
 ## Validation
-Two held-out sets, 89 objects in all, none used to tune the criteria. Both consist of LCDB U=3 objects in the population: 15 on CCD 4, and 74 on CCDs 1–3. For these I counted agreement to within 1%:
+Two held-out sets of LCDB U=3 objects in the population, none used to tune the criteria: 15 on CCD 4, and 74 on CCDs 1–3. For these I counted agreement to within 1%:
 - firm periods: **48 of 55** reproduced (9/10 and 39/45).
 - all grades: 62 of 82 analysed objects reproduced.
 
@@ -31,27 +34,59 @@ The 7 firm-period misses:
 - (7393) Luginbuhl, a known binary: my period matches its orbital period, from mutual events.
 - 2 unexplained: (1850), (17814).
 
-For a broader but weaker comparison, take all 123 firm periods whose objects have an LCDB entry with U≥2: 104 agree within 1%, 4 are a factor of 2 off, and 15 disagree otherwise. Of those 15, 3 are the validation misses above and 12 are LCDB U=2 entries (including 2− and 2+).
+Supplement, outside the pre-registered count: 7 further U=3 objects should have been in these sets but were missed because of an LCDB parsing error (see Caveats). Their 5 firm periods all agree with LCDB.
 
-**Users should therefore expect roughly 13% of the 59 periods to be wrong, mainly by a factor of 2.**
+For a broader but weaker comparison, take all 135 firm periods whose objects have an LCDB entry with U≥2: 116 agree within 1%, 4 are a factor of 2 off, and 15 disagree otherwise. Of those 15, 3 are the validation misses above and 12 are LCDB U=2 entries (including 2− and 2+).
+
+Against DAMIT shape models, 25 of 26 firm periods agree within 1%; the exception, (24198), is at twice the model period.
+
+**Users should therefore expect roughly 13% of firm periods to be wrong, mainly by a factor of 2.**
+
+## Catalogues checked for the "new" label
+- LCDB 2023-10-01 (the latest public release as of 2026-12-01), U≥2.
+- TSSYS-EDR2.
+- DAMIT, all models listed on 2026-12-01. Many relevant models were added in 2026 October without a reference.
+- SsODNet ssoCards (IMCCE), spin solutions with a period.
+- 28 VizieR tables:
+  - TESS: Vavilov+2025, McNeill+2023, Gowanlock+2024.
+  - Gaia: Ďurech & Hanuš 2023, Cellino+2024, MacLennan+2026, Martikainen+2021.
+  - ATLAS: Ďurech+2020.
+  - Others:
+    - ASAS-SN: Hanuš+2021.
+    - K2: Sergeyev+2025, Podlewska-Gaca+2021.
+    - Euclid: Irureta-Goyena+2026.
+    - PTF/iPTF: Waszczak+2015, Chang+2015, 2016.
+    - Pan-STARRS: Chang+2019, Lo+2020.
+    - CNEOST: Yeh+2020.
+    - Ďurech+2018; Marciniak+2018, 2023.
+
+Not checked: ZTF period catalogues (I found none on VizieR), the Ďurech+2022 ATLAS bootstrap periods, and the literature outside these databases.
 
 ## Caveats
-- "Not previously measured" means only that the object is absent from the two catalogues named above. Other catalogues have not yet been checked: newer literature, DAMIT, and the ZTF / ATLAS / Gaia DR3 period catalogues.
-- The full TSSYS data release covering Sectors 42–46 has not yet been published. Many of these objects may already be measured there.
+- "New" means only that no period was found in the catalogues listed above.
+- The full TSSYS data release covering Sectors 42–46 has not yet been published. It may contain these objects.
 - A firm period can be the orbital period of a binary rather than a rotation period, as for (7393).
-- (1907), (3158) and (5191) have LCDB periods with U<2. Each is flagged in the table; (5191) agrees with mine.
-- (2538), (3664), (3993), (19963) and (25644) complete fewer than 4 rotations in the observed arc. Their periods could be aliased by the mid-sector data gap.
-- For 7 objects the two maxima of the double-peaked fold are not significantly different (p_odd > 0.01), so P/2 cannot be excluded. A stricter criterion that would have dropped them was tested on the second validation set and not adopted (of the 6 firm validation periods it would have dropped, 4 were correct).
-- For 7 objects, including (4597), one half of the data alone shows an unrelated peak at least 0.8 times the main peak. These are flagged in the table. This check was added after the results were in.
+- **LCDB parsing error, corrected 2026-12-01.**
+  - LCDB rows with a flag character after the number had lost their number when read, so 16 objects in this population were not counted as "known".
+  - Correcting this moved 12 firm periods out of the candidate list. All 12 agree with LCDB within 1%.
+  - Grades and periods did not change.
+- In the 16-object table:
+  - (25644) completes fewer than 4 rotations in the observed arc. Its period could be aliased by the mid-sector data gap.
+  - For (29693) and (66268), the two maxima of the double-peaked fold are not significantly different (p_odd > 0.01), so P/2 cannot be excluded.
+  - For (4597), (25644), (66268) and (97079), one half of the data alone shows an unrelated peak at least 0.8 times the main peak. This check was added after the results were in.
 - Period uncertainties are the half width at half maximum of the periodogram peak, σ_P = P·(FWHM/2)/f. This is effectively the frequency resolution and is conservative.
-  - For the 104 known firm periods that match LCDB, the median |P − P_LCDB|/σ_P is 0.07.
+  - For the 116 firm periods that match LCDB, the median |P − P_LCDB|/σ_P is 0.07; for the 25 that match DAMIT, 0.04.
   - I added this uncertainty after the results were in; the decision log records this.
-- For (20736), the periods from the two halves of the data differ by 2.3σ.
-- The choice to release Camera 1 rather than CCD 4 alone was made after the second validation set had been analysed.
+- These choices were all made after results were seen; the decision log records each:
+  - releasing Camera 1 rather than CCD 4 alone;
+  - checking the other catalogues;
+  - excluding objects with periods there.
 
 ## Files
-- `table_s44_cam1_firm_unmeasured.csv`: the 59 periods.
+- `table_s44_cam1_firm_unmeasured.csv`: the 16 firm periods found in no catalogue checked.
+- `table_s44_cam1_firm_other_catalogs.csv`: the 31 firm periods absent from LCDB but present elsewhere, with the external periods and their ratio to mine.
 - `results/s44_cam1_ledger.csv`: the full census of 367 objects (one row per object).
+- `results/crossmatch_ext.csv`: every external period found, by object and source.
 - `results/one/*_lc.csv`: light curves. Columns:
   - `t`: light-time-corrected BTJD (JD − 2457000)
   - `m`: reduced instrumental TESS-band magnitude with an arbitrary zero point
@@ -60,4 +95,4 @@ For a broader but weaker comparison, take all 123 firm periods whose objects hav
 - `notes/decisions.md`: the decision log, with timestamps showing which choices were made before and after results were seen.
 
 ## Data sources
-TESScut (MAST), JPL Horizons, SkyBoT (IMCCE), LCDB (Warner, Harris & Pravec 2009), tess-point, TSSYS-EDR2 (Takács et al. 2025).
+TESScut (MAST), JPL Horizons, SkyBoT and SsODNet (IMCCE), LCDB (Warner, Harris & Pravec 2009), tess-point, TSSYS-EDR2 (Takács et al. 2025), DAMIT (Ďurech, Sidorin & Kaasalainen 2010), VizieR (CDS).

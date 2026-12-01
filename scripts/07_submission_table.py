@@ -1,7 +1,10 @@
 """提出用の表（英語の列名、桁を丸める）を作る。2026-12-01 にカメラ 1 全体（59 天体）へ広げた。
 
 入力: results/s44_cam1_firm_unmeasured.csv（05_merge.py の出力。中身は変えない）
-出力: submission/table_s44_cam1_firm_unmeasured.csv
+      results/crossmatch_ext_summary.csv（11_crossmatch.py。LCDB・EDR2 以外のカタログとの照合）
+出力: submission/table_s44_cam1_firm_unmeasured.csv（照合したどのカタログにも周期が無いもの）
+      submission/table_s44_cam1_firm_other_catalogs.csv（LCDB・EDR2 には無いが、ほかのカタログに周期があるもの）
+2026-12-01：「未測定」を、照合したどのカタログにも周期が無いものに狭めた（ユーザーの判断。decisions.md 参照）。
 
 周期の誤差は results/period_err_s44.csv（06_period_err.py、ピリオドグラムの山の半値半幅）から入れる。
 """
@@ -14,10 +17,15 @@ SRC = ROOT / "results" / "s44_cam1_firm_unmeasured.csv"
 ERR = ROOT / "results" / "period_err_s44.csv"
 HALF = ROOT / "results" / "checks" / "half_peaks.csv"   # 10_half_peaks.py（表を一度作った後に走らせる）
 OUT = ROOT / "submission" / "table_s44_cam1_firm_unmeasured.csv"
+OUT2 = ROOT / "submission" / "table_s44_cam1_firm_other_catalogs.csv"
+EXT = ROOT / "results" / "crossmatch_ext_summary.csv"
+EXT_EN = {"ext_agree": "agrees with all periods in other catalogues",
+          "ext_discordant": "at least one period in another catalogue differs by more than 1%",
+          "ext_unknown_src": "a period is listed in SsODNet (Carry+2024 spin solution) whose origin could not be traced"}
 
 NOTE_EN = {
     # 2026-12-01 目視確認の後に追記（decisions.md「提出 28 件の目視確認と 4597 の点検」）
-    4597: "lowest amplitude-to-noise ratio of the 59 (amp/point error = 2.1) and weakest by eye; both halves show the same double-peaked shape (r=0.90); "
+    4597: "lowest amplitude-to-noise ratio of the 47 firm periods absent from LCDB (amp/point error = 2.1) and weakest by eye; both halves show the same double-peaked shape (r=0.90); "
           "second half has an unexplained peak at 2.9 c/d (0.85x the main peak)",
 }
 FEW_ROT = "fewer than 4 rotations in the arc; possible alias with the mid-sector gap"
@@ -73,9 +81,18 @@ def main():
                      f"reaches {h.at[n, 'other_peak_ratio']:.2f}x the main peak")
                 t.at[i, "note"] = "; ".join([v for v in (r["note"], x) if v])
     t = t.sort_values("number")
+    x = pd.read_csv(EXT).set_index("num")
+    assert set(x.index) == set(t["number"])
+    t["ext_category"] = t["number"].map(x["category"])
+    t["ext_periods"] = t["number"].map(x["sources"]).fillna("")
     OUT.parent.mkdir(exist_ok=True)
-    t.to_csv(OUT, index=False)
-    print(f"{len(t)} rows -> {OUT}")
+    u = t[t["ext_category"] == "unmeasured"].drop(columns=["ext_category", "ext_periods"])
+    u.to_csv(OUT, index=False)
+    o = t[t["ext_category"] != "unmeasured"].copy()
+    o["ext_category"] = o["ext_category"].map(EXT_EN)
+    o.to_csv(OUT2, index=False)
+    print(f"{len(u)} rows -> {OUT}")
+    print(f"{len(o)} rows -> {OUT2}")
 
 
 if __name__ == "__main__":

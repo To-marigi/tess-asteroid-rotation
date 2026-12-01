@@ -7,6 +7,9 @@
   - 固定幅。列の位置はヘッダー行の列名の開始位置から決める（名前の間の空白で区切る）。
   - PERIOD は時間単位。U は品質（3=確実, 2=おおむね正しい, 1=怪しい, 0=誤り）。"+"/"-" 付きもある。
   - 2023-10-01 版が最新の公開版（2026-11 時点で minplanobs の CURRENT もこれ）。それ以降の文献は入っていない。
+  - 2026-12-01 修正：番号の後ろ（名前の前）に旗の文字（"*" 601 行、"@" 4 行）が付く行がある。列の切り方では
+    NUMBER 欄が "1929 *" になって数値にできず、番号が空になっていた（607 行。残り 2 行は番号 0 の彗星）。
+    番号は行頭の数字から取り、旗は FLAG 列に分ける。ほかの列の値は変わらない。
 """
 import json, datetime, re
 from pathlib import Path
@@ -36,7 +39,10 @@ def main():
             continue
         rows.append([l[a:b].strip() if b else l[a:].strip() for a, b in bounds])
     df = pd.DataFrame(rows, columns=cols)
-    df["NUMBER"] = pd.to_numeric(df["NUMBER"], errors="coerce").astype("Int64")
+    # 番号の後ろの旗（"*"・"@"）を分けてから数値にする
+    df["FLAG"] = df["NUMBER"].str.extract(r"^\d+\s*(\S*)$")[0].fillna("")
+    df["NUMBER"] = pd.to_numeric(df["NUMBER"].str.extract(r"^(\d+)")[0], errors="coerce").astype("Int64")
+    assert df["NUMBER"].notna().all(), "番号を読めない行がある"
     df["PERIOD"] = pd.to_numeric(df["PERIOD"], errors="coerce")
     df["U_num"] = pd.to_numeric(df["U"].str.extract(r"(\d)")[0], errors="coerce")
     for c in ["AMIN", "AMAX", "H", "DIA."]:

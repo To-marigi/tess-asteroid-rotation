@@ -4,3 +4,4 @@ data/lcdb/
 __pycache__/
 *.pyc
 data/lcdb_summary.csv
+data/external/vizier/
