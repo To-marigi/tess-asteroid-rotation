@@ -5,7 +5,7 @@
 
 Dear LCDB / ALCDEF maintainers,
 
-I am an independent amateur who has analyzed archival TESS full-frame images. I would like to make my results available for inclusion. My analysis covers every numbered asteroid with V≤17 that crossed TESS Sector 44, Camera 1 (367 objects). It yielded 182 firm rotation periods. Of these, 47 have no U≥2 entry in the 2023-10 LCDB release. 36 of the 47 have periods in other databases (mostly the survey-based models of Ďurech & Hanuš 2026); 11 have no period in any database I checked. The table, the light curves and the full census are archived at <<Zenodo DOI>>.
+I am an independent amateur who has analyzed archival TESS full-frame images. I would like to make my results available for inclusion. My analysis covers every numbered asteroid with V≤17 that crossed TESS Sector 44, Camera 1 (367 objects). It yielded 182 firm rotation periods. Of these, 47 have no U≥2 entry in the 2023-10 LCDB release. 36 of the 47 have periods in other databases (mostly the survey-based models of Ďurech & Hanuš 2026); 11 have no period in any database I checked. The table, the light curves and the full census are archived at doi:10.5281/zenodo.24752571.
 
 In two held-out validation sets of LCDB U=3 objects, my firm periods agreed within 1% for 48 of 55. Of the 7 misses, 4 were a factor of 2, one was the orbital period of a known binary, and 2 are unexplained. I describe the 11 as candidates and say that roughly 13% may be wrong.
 

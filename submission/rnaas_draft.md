@@ -50,7 +50,7 @@ I therefore expect ∼13% of firm periods to be in error, mostly by a factor of 
 **Other catalogs.** After the analysis I checked the 47 firm periods absent from LCDB against DAMIT (Ďurech et al. 2010), the survey-based models of Ďurech & Hanuš (2026), SsODNet, and 28 period tables in VizieR from TESS, Gaia, ATLAS, ASAS-SN, PTF, Pan-STARRS, K2 and Euclid. Of the 47, 36 have a period there:
 - 34 have convex-inversion models. Of these, 31 agree with my period within 1%. (24198) is at twice and (4597) at half the model period; (25644) differs by 1.5%.
 
-The remaining **11** are listed in Table 1 and archived at <<Zenodo DOI>>.
+The remaining **11** are listed in Table 1 and archived at doi:10.5281/zenodo.24752571.
 
 **Note on Table 1.** For (66268), P/2 cannot be excluded: the two maxima are not significantly different.
 
@@ -64,10 +64,10 @@ The remaining **11** are listed in Table 1 and archived at <<Zenodo DOI>>.
 - Reporting Camera 1 rather than CCD 4 alone, and excluding periods found in other catalogs, were decided after results were seen.
 
 <!-- 図か表か → 表に決定（2026-12-02、著者）。11 行すべてを載せる。 -->
-**Table 1.** The 11 firm periods found in none of the catalogs checked: number, name, CCD, P and σP (h), peak-to-peak amplitude (mag), S/N, arc (d), notes. The 36 found elsewhere are archived at <<Zenodo DOI>>.
+**Table 1.** The 11 firm periods found in none of the catalogs checked: number, name, CCD, P and σP (h), peak-to-peak amplitude (mag), S/N, arc (d), notes. The 36 found elsewhere are archived at doi:10.5281/zenodo.24752571.
 
 ## Acknowledgments
-This paper includes data collected by the TESS mission, which are publicly available from MAST. I used TESScut, JPL Horizons, SkyBoT, tess-point, DAMIT, SsODNet and VizieR. The code and the full census of 367 objects are available at <<GitHub URL / Zenodo DOI>>.
+This paper includes data collected by the TESS mission, which are publicly available from MAST. I used TESScut, JPL Horizons, SkyBoT, tess-point, DAMIT, SsODNet and VizieR. The code and the full census of 367 objects are available at https://github.com/To-marigi/tess-asteroid-rotation and doi:10.5281/zenodo.24752571.
 
 ## AI disclosure
 <!-- 下書き v2（2026-12-01）。AI がしたことと著者がしたことを書き分けた。
@@ -86,7 +86,7 @@ I used Claude (Anthropic; Claude Opus models) extensively in this work. Claude w
 
 My own role was as follows. I set the goal of the project and directed the work. Before any target results were seen, I reviewed and approved the population definition, the quality criteria and the held-out validation. I inspected the phase-folded light curves of every object in Table 1. I cross-checked the reports of two separate Claude sessions against each other and had any discrepancies resolved. I made every decision on scope and on whether to publish.
 
-My responsibility for this Note is that I judged the results fit for publication on the basis of this pre-registered, validated procedure; I have not independently re-derived every number. The code, the full census, the time-stamped decision log and the light curves are archived at <<Zenodo DOI>>, so every number can be reproduced.
+My responsibility for this Note is that I judged the results fit for publication on the basis of this pre-registered, validated procedure; I have not independently re-derived every number. The code, the full census, the time-stamped decision log and the light curves are archived at doi:10.5281/zenodo.24752571, so every number can be reproduced.
 
 ## References
 <!-- 2026-11-30 照合。7 件すべて確認済み。 -->
