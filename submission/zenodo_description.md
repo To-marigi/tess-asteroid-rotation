@@ -1,7 +1,7 @@
 # Rotation periods from a complete census of TESS Sector 44, Camera 1: 11 new firm periods and 36 cross-checked against other catalogues
 
 **Authors:** Kenichi Osaki (independent / amateur; ORCID 0009-0003-9256-7089)
-**Version:** <<v1.0>> · **Code:** <<GitHub URL + tag>> · **License:** <<CC-BY-4.0 for data, MIT for code>>
+**Version:** v1.0-s44c1 · **Code:** https://github.com/To-marigi/tess-asteroid-rotation (tag v1.0-s44c1) · **License:** CC-BY-4.0 for data, MIT for code
 
 ## Summary
 I give rotation periods for every numbered asteroid that SkyBoT predicts to fall on TESS Sector 44, Camera 1 (CCDs 1–4) with V≤17 on at least one daily epoch. The data are TESS Full-Frame Images, 2021-10-12 to 2021-11-06, at 10-min cadence. The population was defined before any light curve was examined. It contains 367 objects; 351 were analysed, and 182 have firm periods. Every object is recorded in the census, with the outcome for each.
