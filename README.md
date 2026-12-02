@@ -20,7 +20,7 @@ CCD ごとに、1 日ごとの各時刻で SkyBoT の予報位置が CCD 上に�
 | `04_census.py` | 全件の解析と台帳。LCDB との比較、検証組の再現率、列挙数からの内訳 |
 | `05_merge.py` | CCD ごとの母集団・台帳の統合（番号で重複を除く） |
 | `06_period_err.py` 〜 `10_half_peaks.py` | 周期の誤差、提出用の表・図の一覧、前後半の点検 |
-| `11_crossmatch.py` | LCDB 以外のカタログ（DAMIT、SsODNet、VizieR の 28 表）との照合 |
+| `11_crossmatch.py` | LCDB 以外のカタログ（DAMIT、Ďurech & Hanuš 2026、SsODNet、VizieR の 28 表）との照合 |
 
 ```
 python scripts/01_lcdb.py
@@ -46,12 +46,12 @@ python scripts/10_half_peaks.py; python scripts/07_submission_table.py
 | 確かな周期（A かつ P/2P の曖昧フラグなし） | 182 |
 | 既知（LCDB 2023-10 で U≥2、または TSSYS-EDR2） | 222 |
 | 確かな周期で、既知でない | 47 → `results/s44_cam1_firm_unmeasured.csv` |
-| うち、ほかのカタログ（DAMIT など）に周期がある | 31 |
-| **確かな周期で、照合したどのカタログにも周期が無い** | **16** → `submission/table_s44_cam1_firm_unmeasured.csv` |
+| うち、ほかのカタログ（DAMIT、Ďurech & Hanuš 2026 など）に周期がある | 36 |
+| **確かな周期で、照合したどのカタログにも周期が無い** | **11** → `submission/table_s44_cam1_firm_unmeasured.csv` |
 
 - 台帳（全 367 行）：`results/s44_cam1_ledger.csv`。CCD 4 だけの版（131 行、確かな周期で既知でない 23 天体）は `results/pop_s44_c1_d4_v17_census.csv` と `results/s44_c1_d4_firm_unmeasured.csv`。
 - 2026-12-01 夜に LCDB の読み漏れ（16 天体）を直した。既知 206 → 222、確かな周期で既知でない 59 → 47。品質と周期は変わらない（`notes/decisions.md`）。
-- 16 天体には 1 割強の取り違え（主に 2 倍。連星の相互食の公転周期を拾う例もある）が混ざりうる（下の検証の正答率から）。
+- 11 天体には 1 割強の取り違え（主に 2 倍。連星の相互食の公転周期を拾う例もある）が混ざりうる（下の検証の正答率から）。
 
 ## 検証
 - 練習台（LCDB U=3 の 24 天体、基準作りに使用）：再現（|P/P_LCDB−1|<1%）20/23。
@@ -61,7 +61,7 @@ python scripts/10_half_peaks.py; python scripts/07_submission_table.py
 - 保留していた判定基準 v3（奇数次の調和の検定）は、検証組 2 で事前に決めた採用条件を満たさず、不採用。
 
 ## 限界
-- 台帳の「既知」は LCDB 2023-10 版（U≥2）と TSSYS-EDR2（Takács+2025）の 44 天体に限る。提出の「未測定」16 件は、さらに DAMIT・SsODNet・VizieR の 28 表のどれにも周期が無いもの（ZTF の周期カタログ、Ďurech+2022 の ATLAS 周期、文献は未照合）。TSSYS の全データ（S42–46 を含む）は未公開。
+- 台帳の「既知」は LCDB 2023-10 版（U≥2）と TSSYS-EDR2（Takács+2025）の 44 天体に限る。提出の「未測定」11 件は、さらに DAMIT・Ďurech & Hanuš 2026（部分解を含む）・SsODNet・VizieR の 28 表のどれにも周期が無いもの（ZTF の周期カタログ、Ďurech+2022 の ATLAS 周期、文献は未照合）。TSSYS の全データ（S42–46 を含む）は未公開。
 - TESS 単独では一山／二山の取り違えが起きる。曖昧フラグの立つものは「確かな周期」に数えないが、フラグで拾えない 2 倍もある（検証で 4 件）。
 - 連星の相互食があると、自転ではなく公転の周期を拾うことがある。
 - 自転周期が観測の弧の半分を超えるものは A にしない。

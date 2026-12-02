@@ -1,48 +1,48 @@
 num,category,n_sources,sources
-1907,ext_agree,2,Carry+2024 (SsODNet) 42.694 h (0.998); DAMIT model 16974 42.684 h (0.998); DAMIT model 16975 42.684 h (0.998)
+1907,ext_agree,3,Carry+2024 (SsODNet) 42.694 h (0.998); DAMIT model 16974 42.684 h (0.998); DAMIT model 16975 42.684 h (0.998); Durech&Hanus2026 (full) 42.684 h (0.998)
 2198,unmeasured,0,
-2538,ext_unknown_src,0,Carry+2024 (SsODNet) 53.401 h (1.000)
+2538,ext_agree,1,Carry+2024 (SsODNet) 53.401 h (1.000); Durech&Hanus2026 (partial) 53.349 h (1.001)
 2828,unmeasured,0,
-2863,ext_agree,1,DAMIT model 17476 10.498 h (1.000)
-3054,ext_discordant,6,"Cellino+2024 (Gaia DR3) 113.67 h (0.037); Cellino+2024 (SsODNet) 113.67 h (0.037); DAMIT model 17599 4.1945 h (1.000); DAMIT model 17600 4.1945 h (1.000); MacLennan+2026 (Gaia DR3, convex) 113.71 h (0.037); MacLennan+2026 (Gaia DR3, ellipsoid) 113.7 h (0.037)"
-3158,ext_agree,5,DAMIT model 5129 10.327 h (0.999); DAMIT model 5130 10.327 h (0.999); Durech+2020 (ATLAS) 10.327 h (0.999); Hanus+2021 (ASAS-SN) 10.32 h (1.000); Ďurech+2020 (SsODNet) 10.327 h (0.999)
-3449,ext_agree,2,DAMIT model 17806 10.926 h (1.000); DAMIT model 17807 10.926 h (1.000)
-3993,ext_agree,3,DAMIT model 18123 34.414 h (0.996); DAMIT model 18124 34.414 h (0.996); Ďurech+2022a (SsODNet) 34.415 h (0.995)
-4382,ext_agree,7,"Cellino+2024 (Gaia DR3) 12.195 h (1.000); DAMIT model 4316 12.197 h (1.000); DAMIT model 4317 12.197 h (1.000); Durech&Hanus2023 (Gaia DR3) 12.195 h (1.000); MacLennan+2026 (Gaia DR3, convex) 12.195 h (1.000); MacLennan+2026 (Gaia DR3, ellipsoid) 12.195 h (1.000); Ďurech&Hanuš2023 (SsODNet) 12.195 h (1.000)"
-4500,ext_agree,2,Carry+2024 (SsODNet) 4.8818 h (1.000); DAMIT model 18389 4.8819 h (1.000); DAMIT model 18390 4.8819 h (1.000)
-4597,unmeasured,0,
-4682,ext_agree,2,DAMIT model 18486 6.4552 h (1.000); DAMIT model 18487 6.4552 h (1.000)
-5191,ext_agree,3,Carry+2024 (SsODNet) 5.865 h (1.000); DAMIT model 18785 5.8648 h (1.000); DAMIT model 18786 5.8648 h (1.000); Waszczak+2015 (PTF) 5.8649 h (1.000)
-5203,ext_agree,8,"Cellino+2024 (Gaia DR3) 6.932 h (1.000); DAMIT model 4252 6.932 h (1.000); DAMIT model 4253 6.932 h (1.000); Durech&Hanus2023 (Gaia DR3) 6.932 h (1.000); Hanus+2021 (ASAS-SN) 6.932 h (1.000); MacLennan+2026 (Gaia DR3, convex) 6.932 h (1.000); MacLennan+2026 (Gaia DR3, ellipsoid) 6.932 h (1.000); Ďurech&Hanuš2023 (SsODNet) 6.932 h (1.000)"
-5225,ext_agree,2,DAMIT model 18802 71.133 h (0.999); Ďurech+2022a (SsODNet) 71.129 h (0.999)
-5669,ext_discordant,3,DAMIT model 19031 84.855 h (0.999); DAMIT model 19032 84.854 h (0.999); Lam+2023 (SsODNet) 55.191 h (1.536)
-6182,ext_agree,3,Athanasopoulos+2024 (SsODNet) 97.34 h (0.998); DAMIT model 19279 97.341 h (0.998); DAMIT model 19280 97.342 h (0.998)
-6216,unmeasured,0,
+2863,ext_agree,2,DAMIT model 17476 10.498 h (1.000); Durech&Hanus2026 (full) 10.498 h (1.000)
+3054,ext_discordant,7,"Cellino+2024 (Gaia DR3) 113.67 h (0.037); Cellino+2024 (SsODNet) 113.67 h (0.037); DAMIT model 17599 4.1945 h (1.000); DAMIT model 17600 4.1945 h (1.000); Durech&Hanus2026 (full) 4.1945 h (1.000); MacLennan+2026 (Gaia DR3, convex) 113.71 h (0.037); MacLennan+2026 (Gaia DR3, ellipsoid) 113.7 h (0.037)"
+3158,ext_agree,6,DAMIT model 5129 10.327 h (0.999); DAMIT model 5130 10.327 h (0.999); Durech&Hanus2026 (full) 10.327 h (0.999); Durech+2020 (ATLAS) 10.327 h (0.999); Hanus+2021 (ASAS-SN) 10.32 h (1.000); Ďurech+2020 (SsODNet) 10.327 h (0.999)
+3449,ext_agree,3,DAMIT model 17806 10.926 h (1.000); DAMIT model 17807 10.926 h (1.000); Durech&Hanus2026 (full) 10.926 h (1.000)
+3993,ext_agree,4,DAMIT model 18123 34.414 h (0.996); DAMIT model 18124 34.414 h (0.996); Durech&Hanus2026 (full) 34.414 h (0.996); Ďurech+2022a (SsODNet) 34.415 h (0.995)
+4382,ext_agree,8,"Cellino+2024 (Gaia DR3) 12.195 h (1.000); DAMIT model 4316 12.197 h (1.000); DAMIT model 4317 12.197 h (1.000); Durech&Hanus2023 (Gaia DR3) 12.195 h (1.000); Durech&Hanus2026 (full) 12.195 h (1.000); MacLennan+2026 (Gaia DR3, convex) 12.195 h (1.000); MacLennan+2026 (Gaia DR3, ellipsoid) 12.195 h (1.000); Ďurech&Hanuš2023 (SsODNet) 12.195 h (1.000)"
+4500,ext_agree,3,Carry+2024 (SsODNet) 4.8818 h (1.000); DAMIT model 18389 4.8819 h (1.000); DAMIT model 18390 4.8819 h (1.000); Durech&Hanus2026 (full) 4.8818 h (1.000)
+4597,ext_discordant,1,Durech&Hanus2026 (partial) 17.748 h (0.500)
+4682,ext_agree,3,DAMIT model 18486 6.4552 h (1.000); DAMIT model 18487 6.4552 h (1.000); Durech&Hanus2026 (full) 6.4552 h (1.000)
+5191,ext_agree,4,Carry+2024 (SsODNet) 5.865 h (1.000); DAMIT model 18785 5.8648 h (1.000); DAMIT model 18786 5.8648 h (1.000); Durech&Hanus2026 (full) 5.8648 h (1.000); Waszczak+2015 (PTF) 5.8649 h (1.000)
+5203,ext_agree,9,"Cellino+2024 (Gaia DR3) 6.932 h (1.000); DAMIT model 4252 6.932 h (1.000); DAMIT model 4253 6.932 h (1.000); Durech&Hanus2023 (Gaia DR3) 6.932 h (1.000); Durech&Hanus2026 (full) 6.932 h (1.000); Hanus+2021 (ASAS-SN) 6.932 h (1.000); MacLennan+2026 (Gaia DR3, convex) 6.932 h (1.000); MacLennan+2026 (Gaia DR3, ellipsoid) 6.932 h (1.000); Ďurech&Hanuš2023 (SsODNet) 6.932 h (1.000)"
+5225,ext_agree,3,DAMIT model 18802 71.133 h (0.999); Durech&Hanus2026 (full) 71.133 h (0.999); Ďurech+2022a (SsODNet) 71.129 h (0.999)
+5669,ext_discordant,4,DAMIT model 19031 84.855 h (0.999); DAMIT model 19032 84.854 h (0.999); Durech&Hanus2026 (full) 84.855 h (0.999); Lam+2023 (SsODNet) 55.191 h (1.536)
+6182,ext_agree,4,Athanasopoulos+2024 (SsODNet) 97.34 h (0.998); DAMIT model 19279 97.341 h (0.998); DAMIT model 19280 97.342 h (0.998); Durech&Hanus2026 (full) 97.341 h (0.998)
+6216,ext_agree,1,Durech&Hanus2026 (partial) 3.264 h (1.000)
 6727,unmeasured,0,
-6769,ext_agree,1,DAMIT model 19577 10.955 h (1.000)
+6769,ext_agree,2,DAMIT model 19577 10.955 h (1.000); Durech&Hanus2026 (full) 10.955 h (1.000)
 9214,unmeasured,0,
-9240,ext_unknown_src,0,Carry+2024 (SsODNet) 3.5492 h (1.000)
-9513,ext_agree,4,DAMIT model 16036 4.1086 h (1.000); DAMIT model 16037 4.1085 h (1.000); Durech&Hanus2023 (Gaia DR3) 4.1086 h (1.000); Ďurech&Hanuš2023 (SsODNet) 4.1086 h (1.000)
+9240,ext_agree,1,Carry+2024 (SsODNet) 3.5492 h (1.000); Durech&Hanus2026 (partial) 3.5492 h (1.000)
+9513,ext_agree,5,DAMIT model 16036 4.1086 h (1.000); DAMIT model 16037 4.1085 h (1.000); Durech&Hanus2023 (Gaia DR3) 4.1086 h (1.000); Durech&Hanus2026 (full) 4.1085 h (1.000); Ďurech&Hanuš2023 (SsODNet) 4.1086 h (1.000)
 10363,unmeasured,0,
-14587,ext_discordant,7,"Cellino+2024 (Gaia DR3) 46.463 h (0.061); DAMIT model 7709 2.8147 h (1.000); DAMIT model 7710 2.8147 h (1.000); Durech&Hanus2023 (Gaia DR3) 2.8147 h (1.000); MacLennan+2026 (Gaia DR3, convex) 46.441 h (0.061); MacLennan+2026 (Gaia DR3, ellipsoid) 46.446 h (0.061); Ďurech&Hanuš2023 (SsODNet) 2.8147 h (1.000)"
+14587,ext_discordant,8,"Cellino+2024 (Gaia DR3) 46.463 h (0.061); DAMIT model 7709 2.8147 h (1.000); DAMIT model 7710 2.8147 h (1.000); Durech&Hanus2023 (Gaia DR3) 2.8147 h (1.000); Durech&Hanus2026 (partial) 2.8143 h (1.000); MacLennan+2026 (Gaia DR3, convex) 46.441 h (0.061); MacLennan+2026 (Gaia DR3, ellipsoid) 46.446 h (0.061); Ďurech&Hanuš2023 (SsODNet) 2.8147 h (1.000)"
 19129,unmeasured,0,
-19963,ext_agree,2,DAMIT model 24701 84.818 h (1.010); DAMIT model 24702 84.818 h (1.010)
-20682,ext_agree,1,DAMIT model 24943 5.0985 h (1.000)
-20736,ext_agree,2,DAMIT model 24964 33.712 h (1.002); DAMIT model 24965 33.712 h (1.002)
+19963,ext_agree,3,DAMIT model 24701 84.818 h (1.010); DAMIT model 24702 84.818 h (1.010); Durech&Hanus2026 (full) 84.818 h (1.010)
+20682,ext_agree,2,DAMIT model 24943 5.0985 h (1.000); Durech&Hanus2026 (full) 5.0985 h (1.000)
+20736,ext_agree,3,DAMIT model 24964 33.712 h (1.002); DAMIT model 24965 33.712 h (1.002); Durech&Hanus2026 (full) 33.712 h (1.002)
 21035,unmeasured,0,
-23027,ext_agree,1,DAMIT model 25626 10.884 h (1.000)
+23027,ext_agree,2,DAMIT model 25626 10.884 h (1.000); Durech&Hanus2026 (full) 10.884 h (1.000)
 24198,ext_discordant,3,DAMIT model 9519 7.6157 h (2.000); Durech&Hanus2023 (Gaia DR3) 7.6157 h (2.000); Ďurech&Hanuš2023 (SsODNet) 7.6157 h (2.000)
 24925,ext_agree,1,Carry+2024 (SsODNet) 4.542 h (1.000); Cellino+2024 (Gaia DR3) 4.5416 h (1.000)
-25390,ext_discordant,6,"Cellino+2024 (Gaia DR3) 112.53 h (0.997); Cellino+2024 (SsODNet) 112.53 h (0.997); DAMIT model 26372 112.52 h (0.997); MacLennan+2026 (Gaia DR3, convex) 112.54 h (0.997); MacLennan+2026 (Gaia DR3, ellipsoid) 112.53 h (0.997); McNeill+2023 (TESS) 62.738 h (1.788)"
-25644,unmeasured,0,
-29693,unmeasured,0,
-30859,ext_agree,1,DAMIT model 27936 5.189 h (1.000)
-32138,ext_agree,1,DAMIT model 28278 99.111 h (1.003)
+25390,ext_discordant,7,"Cellino+2024 (Gaia DR3) 112.53 h (0.997); Cellino+2024 (SsODNet) 112.53 h (0.997); DAMIT model 26372 112.52 h (0.997); Durech&Hanus2026 (full) 112.52 h (0.997); MacLennan+2026 (Gaia DR3, convex) 112.54 h (0.997); MacLennan+2026 (Gaia DR3, ellipsoid) 112.53 h (0.997); McNeill+2023 (TESS) 62.738 h (1.788)"
+25644,ext_discordant,1,Durech&Hanus2026 (partial) 189.38 h (1.015)
+29693,ext_agree,1,Durech&Hanus2026 (partial) 13.711 h (1.001)
+30859,ext_agree,2,DAMIT model 27936 5.189 h (1.000); Durech&Hanus2026 (full) 5.189 h (1.000)
+32138,ext_agree,2,DAMIT model 28278 99.111 h (1.003); Durech&Hanus2026 (full) 99.111 h (1.003)
 41541,unmeasured,0,
 41770,unmeasured,0,
 43232,ext_agree,4,"Cellino+2024 (Gaia DR3) 4.7657 h (1.000); Cellino+2024 (SsODNet) 4.766 h (1.000); MacLennan+2026 (Gaia DR3, convex) 4.7657 h (1.000); MacLennan+2026 (Gaia DR3, ellipsoid) 4.7657 h (1.000)"
 43608,unmeasured,0,
 66268,unmeasured,0,
-97079,unmeasured,0,
-97277,ext_agree,3,DAMIT model 16128 4.7288 h (1.000); Durech&Hanus2023 (Gaia DR3) 4.7288 h (1.000); Ďurech&Hanuš2023 (SsODNet) 4.7288 h (1.000)
-103009,ext_unknown_src,0,Carry+2024 (SsODNet) 2.9501 h (2.000)
+97079,ext_agree,1,Durech&Hanus2026 (full) 6.6033 h (1.000)
+97277,ext_agree,4,DAMIT model 16128 4.7288 h (1.000); Durech&Hanus2023 (Gaia DR3) 4.7288 h (1.000); Durech&Hanus2026 (full) 4.7288 h (1.000); Ďurech&Hanuš2023 (SsODNet) 4.7288 h (1.000)
+103009,ext_agree,1,Carry+2024 (SsODNet) 2.9501 h (2.000); Durech&Hanus2026 (partial) 5.9002 h (1.000)

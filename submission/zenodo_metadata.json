@@ -1,5 +1,5 @@
 {
-  "title": "Rotation periods from a complete census of TESS Sector 44, Camera 1: 16 new firm periods and 31 cross-checked against other catalogues",
+  "title": "Rotation periods from a complete census of TESS Sector 44, Camera 1: 11 new firm periods and 36 cross-checked against other catalogues",
   "upload_type": "dataset",
   "description": "<<paste the Summary, Validation and Caveats sections of submission/zenodo_description.md as HTML>>",
   "creators": [
@@ -45,7 +45,12 @@
       "identifier": "10.1051/0004-6361/200912693",
       "relation": "references",
       "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.22812438",
+      "relation": "references",
+      "scheme": "doi"
     }
   ],
-  "notes": "Held-out validation reproduced 48/55 firm periods; ~13% may be wrong (mostly by a factor of 2; one was a binary orbital period). 'New' means no period was found in LCDB 2023-10 (U>=2), TSSYS-EDR2, DAMIT, SsODNet or the 28 VizieR tables listed in the description."
+  "notes": "Held-out validation reproduced 48/55 firm periods; ~13% may be wrong (mostly by a factor of 2; one was a binary orbital period). 'New' means no period was found in LCDB 2023-10 (U>=2), TSSYS-EDR2, DAMIT, Durech & Hanus 2026 (arXiv:2610.06082), SsODNet or the 28 VizieR tables listed in the description."
 }

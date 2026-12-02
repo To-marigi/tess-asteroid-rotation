@@ -7,6 +7,9 @@
 - DAMIT（https://astro.troja.mff.cuni.cz/projects/damit/）：天体の一覧表（exports/table/asteroids）で DAMIT の ID を引き、
   天体ごとのモデル一覧と各モデルのページから周期・作成日・文献を取る。data/external/damit/。
   - 2026-10 に文献なしで加わったモデルが多い（未出版の可能性）。文献の有無を damit_refs 列に残す。
+- Ďurech & Hanuš 2026（arXiv:2610.06082、Zenodo 10.5281/zenodo.22812438）の spin_results と spin_results_partial。
+  2026-10 に DAMIT へ文献なしで入ったモデルはこの論文のもの（論文の Data availability に「新しいモデルはすべて DAMIT と Zenodo」）。
+  部分解（極が決まらないもの）は DAMIT に入っておらず、Zenodo の表にしか無い。data/external/durech_hanus2026/。
 - 一致は |P_ours/P_ext − 1| < 1%（04_census.py の LCDB との比較と同じ幅）。
 
 入力: results/s44_cam1_firm_unmeasured.csv（05_merge.py）
@@ -111,6 +114,19 @@ def key(v):
     return re.sub(r"[^0-9a-z]", "", str(v).lower())
 
 
+def durech_hanus2026(nums):
+    base = "https://zenodo.org/api/records/22812438/files/{}/content"
+    out = []
+    for f, lab in [("spin_results", "Durech&Hanus2026 (full)"), ("spin_results_partial", "Durech&Hanus2026 (partial)")]:
+        t = get(base.format(f), ROOT / "data" / "external" / "durech_hanus2026" / f"{f}.txt")
+        for l in t.splitlines()[1:]:
+            w = l.split()
+            # 1 行目が天体、続く行は同じ天体の別の極（番号の欄が空白）
+            if l[:6].strip() and w[0].isdigit() and int(w[0]) in nums:
+                out.append(dict(num=int(w[0]), source=lab, table="zenodo:22812438", P_ext_h=float(w[1]), method="convex inversion"))
+    return out
+
+
 def num_of(v):
     m = re.match(r"^\s*\(?(\d+)\)?(\s|$)", str(v))
     return int(m.group(1)) if m else None
@@ -155,6 +171,7 @@ def main():
                 seen.add((bib, round(pv, 5)))
                 rows.append(dict(num=n, source=f"{bib} (SsODNet)", table="ssocard", P_ext_h=float(pv), method=s.get("technique")))
     rows += damit(nums)
+    rows += durech_hanus2026(nums)
     X = pd.DataFrame(rows)
     P = U.set_index("num")["P_double_h"]
     X["P_h"] = X["num"].map(P)

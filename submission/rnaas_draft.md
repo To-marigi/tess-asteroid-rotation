@@ -12,7 +12,7 @@
 Kenichi Osaki (ORCID 0009-0003-9256-7089), Independent researcher, Nagoya, Japan
 
 ## Abstract
-I analyzed TESS full-frame-image photometry for a population of 367 numbered asteroids, defined in advance, that crossed Sector 44, Camera 1. Of the 351 analyzed objects, 182 yielded firm rotation periods. On two held-out validation sets, 48 of 55 firm periods reproduced LCDB values. Of the 47 firm periods absent from LCDB (U≥2) and TSSYS-EDR2, 31 appear in other period catalogs or shape-model databases, and 25 of the 26 DAMIT models agree. The remaining 16 have no period in the catalogs checked.
+I analyzed TESS full-frame-image photometry for a population of 367 numbered asteroids, defined in advance, that crossed Sector 44, Camera 1. Of the 351 analyzed objects, 182 yielded firm rotation periods. On two held-out validation sets, 48 of 55 firm periods reproduced LCDB values. Of the 47 firm periods absent from LCDB (U≥2) and TSSYS-EDR2, 36 appear in other catalogs; 31 of the 34 with convex-inversion models agree. The remaining 11 have no period in the catalogs checked.
 
 ## 1. Introduction
 TESS full-frame images record thousands of asteroids with nearly continuous coverage over ∼25 days (Pál et al. 2020; McNeill et al. 2023). Large surveys extract many periods, but their completeness and error rates are hard to judge for a given field. I report a small census that is complete for its field. I fixed the population, the quality criteria and the definition of "known" before examining the target light curves, and I report the outcome for every object.
@@ -53,30 +53,26 @@ Of the 351 analyzed objects, 199 received grade A and 182 have firm periods. Of 
 
 I therefore expect ∼13% of firm periods to be in error, mostly by a factor of 2.
 
-**Other catalogs.** After the analysis I checked the 47 firm periods absent from LCDB against DAMIT (Ďurech et al. 2010), SsODNet, and 28 period tables in VizieR from TESS, Gaia, ATLAS, ASAS-SN, PTF, Pan-STARRS, K2 and Euclid. Of the 47, 31 have a period there:
-- 26 have DAMIT shape models. Of these, 25 agree with my period within 1%, and (24198) is at twice the model period.
-- Most of these DAMIT models were added in 2026 October without a reference.
+**Other catalogs.** After the analysis I checked the 47 firm periods absent from LCDB against DAMIT (Ďurech et al. 2010), the survey-based models of Ďurech & Hanuš (2026), SsODNet, and 28 period tables in VizieR from TESS, Gaia, ATLAS, ASAS-SN, PTF, Pan-STARRS, K2 and Euclid. Of the 47, 36 have a period there:
+- 34 have convex-inversion models. Of these, 31 agree with my period within 1%. (24198) is at twice and (4597) at half the model period; (25644) differs by 1.5%.
 
-The remaining **16** are listed in Table 1 and archived at <<Zenodo DOI>>.
+The remaining **11** are listed in Table 1 and archived at <<Zenodo DOI>>.
 
-**Notes on Table 1.**
-- (25644) completes fewer than 4 rotations in the arc and may be aliased with the mid-sector gap.
-- For (29693) and (66268), P/2 cannot be excluded: the two maxima are not significantly different.
-- (4597) has the lowest amplitude-to-noise ratio; both data halves show the same double-peaked shape.
+**Note on Table 1.** For (66268), P/2 cannot be excluded: the two maxima are not significantly different.
 
 ## 5. Caveats
-- "New" refers only to the catalogs named in Section 4. I did not check ZTF period catalogs, the Ďurech et al. (2022) ATLAS periods, or the literature outside these databases.
+- "New" refers only to the catalogs named in Section 4. The Ďurech et al. (2022) ATLAS periods are not public, and I did not search the literature outside these databases.
 - The full TSSYS release covering Year 4 has not yet been published and may contain these objects.
 - As (7393) shows, a firm period can be the orbital period of a binary rather than a rotation period.
 - **Period uncertainties.**
   - σP is the half width at half maximum of the power-spectrum peak, propagated to P = 2/f. This is close to the frequency resolution (FWHM·T ≈ 0.84), so it is conservative.
-  - For the 116 firm periods that agree with LCDB, the median |P − P_LCDB|/σP is 0.07. For the 25 that agree with DAMIT, it is 0.04.
+  - For the 116 firm periods that agree with LCDB, the median |P − P_LCDB|/σP is 0.07. For the 31 that agree with inversion models, it is 0.04.
   - The uncertainty method was chosen after the periods had been measured.
 - An LCDB parsing error, found during the catalog check, had left 16 objects out of "known"; correcting it removed 12 earlier candidates. Seven of the 16 were U=3 objects missed by the validation sets; their 5 firm periods all agree with LCDB but are not added to the 48/55.
 - Reporting Camera 1 rather than CCD 4 alone, and excluding periods found in other catalogs, were decided after results were seen.
 
-<!-- 図か表はどちらか 1 つだけ。表にする場合、16 行なら全行を載せられる。図にする場合（位相畳み込み図、または検証組の P 対 P_LCDB）は、この表の節を図の説明文に差し替える。どちらにするかは未定。 -->
-**Table 1.** Number, name, CCD, P (h), σP (h), peak-to-peak amplitude (mag), S/N, observed arc (d), and notes for the 16 firm periods found in none of the catalogs checked. (From `table_s44_cam1_firm_unmeasured.csv`; the 31 found elsewhere are in `table_s44_cam1_firm_other_catalogs.csv` at <<Zenodo DOI>>.)
+<!-- 図か表はどちらか 1 つだけ。表にする場合、11 行なので全行を載せられる。図にする場合（位相畳み込み図、または検証組の P 対 P_LCDB）は、この表の節を図の説明文に差し替える。どちらにするかは未定。 -->
+**Table 1.** Number, name, CCD, P (h), σP (h), peak-to-peak amplitude (mag), S/N, observed arc (d), and notes for the 11 firm periods found in none of the catalogs checked. (From `table_s44_cam1_firm_unmeasured.csv`; the 36 found elsewhere are in `table_s44_cam1_firm_other_catalogs.csv` at <<Zenodo DOI>>.)
 
 ## Acknowledgments
 This paper includes data collected by the TESS mission, which are publicly available from MAST. I used TESScut, JPL Horizons, SkyBoT, tess-point, DAMIT, SsODNet and VizieR. The code and the full census of 367 objects are available at <<GitHub URL / Zenodo DOI>>.
@@ -91,7 +87,7 @@ This paper includes data collected by the TESS mission, which are publicly avail
      Q5 ライトカーブの図を自分の目で見たか？ → 解決済み（2026-12-01）。CCD 4 の 28 件を見て 4597 が弱いと指摘した後、
         カメラ 1 全体に広げた 59 件も gallery_59.html で全件見て、位相が概ね波になっていることを確認した。
         開示文は "all 59 objects" の文で確定し、28 件だけの文は消した。
-        2026-12-01 夜、照合で表が 16 件に絞られたので "every object in Table 1" に直した（見た 59 件に 16 件は含まれる）。
+        2026-12-01 夜、照合で表が 16 件に絞られたので "every object in Table 1" に直した（見た 59 件に 16 件は含まれる）。2026-12-02 に 11 件になったが、同じく 59 件に含まれる。
      旧版にあった "I verified each reference" は事実と違うので削った（参考文献の照合は Claude がした）。 -->
 I used Claude (Anthropic; Claude Opus models) extensively in this work. Claude wrote and ran all of the analysis code. It proposed the photometry, the period search, the quality criteria and the validation design. It checked the references against Crossref, ASCL, arXiv, the publishers' pages and the IMCCE citation page, and it drafted the text of this Note.
 
@@ -106,6 +102,7 @@ My responsibility for this Note is that I judged the results fit for publication
 - [確認済] Burke, C. J., Levine, A., Fausnaugh, M., et al. 2020, TESS-Point: High precision TESS pointing tool, Astrophysics Source Code Library, ascl:2003.001
 - [確認済：Crossref と IOP の論文ページ] McNeill, A., Gowanlock, M., Mommert, M., et al. 2023, AJ, 166, 152, doi:10.3847/1538-3881/acf194
 - [確認済：Crossref（2026-12-01）。DAMIT の紹介論文] Ďurech, J., Sidorin, V., & Kaasalainen, M. 2010, A&A, 513, A46, doi:10.1051/0004-6361/200912693
+- [確認済：arXiv（2026-12-02）。Zenodo 10.5281/zenodo.22812438] Ďurech, J., & Hanuš, J. 2026, arXiv:2610.06082 (Spins and shapes of asteroids reconstructed from photometry from surveys)
 - [確認済] Pál, A., Szakáts, R., Kiss, C., et al. 2020, ApJS, 247, 26, doi:10.3847/1538-4365/ab64f0
 - [確認済。**PASP に掲載済み**] Takács, N., Kiss, C., Szakáts, R., & Pál, A. 2025, PASP, 137, 044401, doi:10.1088/1538-3873/adc0c1 (Solar System Objects Observed with TESS—Early Data Release 2)
 - [確認済] Warner, B. D., Harris, A. W., & Pravec, P. 2009, Icarus, 202, 134, doi:10.1016/j.icarus.2009.02.003
