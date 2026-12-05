@@ -6,3 +6,4 @@ __pycache__/
 data/lcdb_summary.csv
 data/external/vizier/
 submission_package/
+submission_package.zip
