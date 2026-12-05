@@ -44,7 +44,8 @@ def main():
         "V_min_pred": d["V_min"].round(1),
         # 周期の桁は誤差の有効数字 2 桁に合わせる
         "P_h": [f"{p:.{max(0, 1 - int(np.floor(np.log10(s))))}f}" for p, s in zip(d["P_double_h"], d["sigma_P_h"])],
-        "P_err_h": d["sigma_P_h"].map(lambda x: float(f"{x:.2g}")),   # 有効数字 2 桁
+        # 有効数字 2 桁を文字列で保つ（0.010 が 0.01 にならないように。2026-12-03 修正）
+        "P_err_h": d["sigma_P_h"].map(lambda x: f"{x:#.2g}".rstrip(".")),
         "amp_pp_mag": d["amp_pp"].round(2),
         "SNR": d["snr"].round(0).astype(int),
         "ctrl_ratio": d["ctrl_ratio"].round(3),
