@@ -1,0 +1,20 @@
+{"num": 186, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}], "error": null}
+{"num": 915, "sectors": [{"sector": 43, "camera": 3, "ccd": 4}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}], "error": null}
+{"num": 1188, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}], "error": null}
+{"num": 297, "sectors": [{"sector": 12, "camera": 1, "ccd": 4}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}, {"sector": 92, "camera": 2, "ccd": 4}, {"sector": 94, "camera": 1, "ccd": 4}], "error": null}
+{"num": 1398, "sectors": [{"sector": 12, "camera": 1, "ccd": 3}, {"sector": 12, "camera": 1, "ccd": 4}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 62, "camera": 1, "ccd": 4}, {"sector": 92, "camera": 2, "ccd": 4}], "error": null}
+{"num": 5357, "sectors": [{"sector": 12, "camera": 1, "ccd": 3}, {"sector": 12, "camera": 1, "ccd": 4}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 62, "camera": 1, "ccd": 3}, {"sector": 92, "camera": 3, "ccd": 2}], "error": null}
+{"num": 3763, "sectors": [{"sector": 28, "camera": 1, "ccd": 4}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}], "error": null}
+{"num": 2181, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}], "error": null}
+{"num": 4714, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 92, "camera": 2, "ccd": 1}, {"sector": 94, "camera": 1, "ccd": 3}], "error": null}
+{"num": 3658, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}], "error": null}
+{"num": 5823, "sectors": [{"sector": 11, "camera": 1, "ccd": 3}, {"sector": 11, "camera": 1, "ccd": 4}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}, {"sector": 63, "camera": 1, "ccd": 4}, {"sector": 92, "camera": 4, "ccd": 1}], "error": null}
+{"num": 4148, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}, {"sector": 66, "camera": 1, "ccd": 4}, {"sector": 84, "camera": 1, "ccd": 4}], "error": null}
+{"num": 7572, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}, {"sector": 85, "camera": 1, "ccd": 3}], "error": null}
+{"num": 8341, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}], "error": null}
+{"num": 3092, "sectors": [{"sector": 13, "camera": 1, "ccd": 3}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 91, "camera": 3, "ccd": 3}], "error": null}
+{"num": 3078, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}, {"sector": 92, "camera": 4, "ccd": 2}, {"sector": 96, "camera": 1, "ccd": 4}], "error": null}
+{"num": 18161, "sectors": [{"sector": 11, "camera": 1, "ccd": 3}, {"sector": 28, "camera": 1, "ccd": 3}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 92, "camera": 3, "ccd": 2}, {"sector": 95, "camera": 1, "ccd": 4}], "error": null}
+{"num": 3196, "sectors": [{"sector": 12, "camera": 1, "ccd": 3}, {"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}, {"sector": 92, "camera": 3, "ccd": 3}, {"sector": 95, "camera": 1, "ccd": 3}], "error": null}
+{"num": 6098, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}, {"sector": 45, "camera": 1, "ccd": 3}], "error": null}
+{"num": 13137, "sectors": [{"sector": 43, "camera": 4, "ccd": 1}, {"sector": 44, "camera": 2, "ccd": 2}], "error": null}
