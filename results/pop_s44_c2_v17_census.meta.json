@@ -1,0 +1,123 @@
+{
+ "pop": "data/pop_s44_c2_v17.csv",
+ "sector": 44,
+ "breakdown": {
+  "n_enumerated": 175,
+  "n_tesscut_confirmed": 175,
+  "n_no_cutout": 9,
+  "n_too_few_points": 1,
+  "n_error": 0,
+  "n_analyzed": 165,
+  "n_by_quality": {
+   "B": 67,
+   "A": 63,
+   "C": 34,
+   "N": 1
+  },
+  "n_firm": 54,
+  "n_firm_unknown": 4,
+  "n_firm_v3": 51,
+  "n_firm_v3_unknown": 4,
+  "n_AB_unknown": 23,
+  "n_known": 139
+ },
+ "heldout": {
+  "n_heldout_enumerated": 91,
+  "n_heldout_analyzed": 87,
+  "reproduced_same_1pct": 50,
+  "harmonic": 6,
+  "other": 31,
+  "by_quality": {
+   "A": {
+    "n": 45,
+    "same": 38
+   },
+   "B": {
+    "n": 24,
+    "same": 11
+   },
+   "C": {
+    "n": 18,
+    "same": 1
+   },
+   "N": {
+    "n": 0,
+    "same": 0
+   }
+  },
+  "firm": {
+   "n": 37,
+   "same": 34
+  },
+  "firm_v3": {
+   "n": 35,
+   "same": 33
+  },
+  "removed_by_odd": {
+   "n": 2,
+   "same": 1,
+   "not_same": 1
+  },
+  "missed_by_lcdb_parse": {
+   "n_enumerated": 0,
+   "n_analyzed": 0,
+   "nums": [],
+   "reproduced_same_1pct": 0,
+   "firm": {
+    "n": 0,
+    "same": 0
+   }
+  }
+ },
+ "n": 175,
+ "status": {
+  "ok": 165,
+  "no_cutout": 9,
+  "too_few_points": 1
+ },
+ "quality": {
+  "B": 67,
+  "A": 63,
+  "C": 34,
+  "null": 10,
+  "N": 1
+ },
+ "lcdb_match_by_quality": [
+  [
+   "A",
+   "double",
+   6
+  ],
+  [
+   "A",
+   "other",
+   6
+  ],
+  [
+   "A",
+   "same",
+   48
+  ],
+  [
+   "B",
+   "other",
+   28
+  ],
+  [
+   "B",
+   "same",
+   22
+  ],
+  [
+   "C",
+   "other",
+   25
+  ],
+  [
+   "C",
+   "same",
+   1
+  ]
+ ],
+ "created": "2026-12-06T18:08:31"
+}

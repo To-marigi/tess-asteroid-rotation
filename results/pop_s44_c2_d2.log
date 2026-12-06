@@ -1,0 +1,49 @@
+CCD 中心 RA=82.88 Dec=30.05 半径=8.96°
+  JD 2459499.5: V≤17.0 の番号付き 11、CCD 上 6
+  JD 2459500.5: V≤17.0 の番号付き 13、CCD 上 8
+  JD 2459501.5: V≤17.0 の番号付き 12、CCD 上 7
+  JD 2459502.5: V≤17.0 の番号付き 12、CCD 上 7
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459503.5: V≤17.0 の番号付き 11、CCD 上 7
+  JD 2459504.5: V≤17.0 の番号付き 11、CCD 上 5
+  JD 2459505.5: V≤17.0 の番号付き 11、CCD 上 5
+  JD 2459506.5: V≤17.0 の番号付き 11、CCD 上 5
+  JD 2459507.5: V≤17.0 の番号付き 10、CCD 上 5
+  JD 2459508.5: V≤17.0 の番号付き 10、CCD 上 5
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459509.5: V≤17.0 の番号付き 10、CCD 上 5
+  JD 2459510.5: V≤17.0 の番号付き 20、CCD 上 11
+  JD 2459511.5: V≤17.0 の番号付き 19、CCD 上 11
+  JD 2459512.5: V≤17.0 の番号付き 19、CCD 上 11
+  JD 2459513.5: V≤17.0 の番号付き 19、CCD 上 11
+  JD 2459514.5: V≤17.0 の番号付き 19、CCD 上 11
+  JD 2459515.5: V≤17.0 の番号付き 18、CCD 上 11
+  JD 2459516.5: V≤17.0 の番号付き 18、CCD 上 10
+  JD 2459517.5: V≤17.0 の番号付き 18、CCD 上 10
+  JD 2459518.5: V≤17.0 の番号付き 18、CCD 上 10
+  JD 2459519.5: V≤17.0 の番号付き 18、CCD 上 10
+  JD 2459520.5: V≤17.0 の番号付き 26、CCD 上 16
+  JD 2459521.5: V≤17.0 の番号付き 25、CCD 上 15
+  JD 2459522.5: V≤17.0 の番号付き 24、CCD 上 15
+WARNING: IllegalSecondWarning: 'second' was found  to be '60.0', which is not in range [0,60). Treating as 0 sec, +1 min [astropy.coordinates.angles.formats]
+  JD 2459523.5: V≤17.0 の番号付き 23、CCD 上 14
+  JD 2459524.5: V≤17.0 の番号付き 23、CCD 上 13
+  JD 2459525.5: V≤17.0 の番号付き 22、CCD 上 13
+  TESScut 確認 0/20
+{
+ "sector": 44,
+ "cam": 2,
+ "ccd": 2,
+ "vmax": 17.0,
+ "step_days": 1.0,
+ "center": [
+  82.87901728618596,
+  30.045673076923077
+ ],
+ "radius_deg": 8.956149828826172,
+ "n_population": 20,
+ "n_confirmed": 20,
+ "skybot_url": "https://ssp.imcce.fr/webservices/skybot/api/conesearch.php",
+ "skybot_location": "500 (geocenter)",
+ "created": "2026-12-06T16:47:13"
+}

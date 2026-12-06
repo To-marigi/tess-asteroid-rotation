@@ -1,0 +1,30 @@
+{
+ "censuses": [
+  "results/pop_s44_c2_v17_census.csv"
+ ],
+ "pops": [
+  "data/pop_s44_c2_d1_v17.csv",
+  "data/pop_s44_c2_d2_v17.csv",
+  "data/pop_s44_c2_d3_v17.csv",
+  "data/pop_s44_c2_d4_v17.csv"
+ ],
+ "n_enumerated_union": 175,
+ "n_tesscut_confirmed": 175,
+ "n_tesscut_not_crossing": 0,
+ "n_no_cutout": 9,
+ "n_too_few": 1,
+ "n_error": 0,
+ "n_analyzed": 165,
+ "n_by_quality": {
+  "B": 67,
+  "A": 63,
+  "C": 34,
+  "N": 1
+ },
+ "n_firm": 54,
+ "n_known": 139,
+ "n_firm_unknown": 4,
+ "n_firm_v3_unknown": 4,
+ "firm_unmeasured_file": "results\\s44_cam2_firm_unmeasured.csv",
+ "created": "2026-12-06T18:08:55"
+}

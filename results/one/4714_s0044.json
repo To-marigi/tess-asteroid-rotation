@@ -1,0 +1,71 @@
+{
+ "number": 4714,
+ "sector": 44,
+ "size": 21,
+ "r_ap": 2.0,
+ "n_frames": 294,
+ "n_good": 294,
+ "n_tplok": 294,
+ "n_pos": 259,
+ "t_start": 2500.2143613130247,
+ "t_end": 2502.2492693356116,
+ "cams": [
+  2
+ ],
+ "ccds": [
+  2
+ ],
+ "speed_px_d": 18.372335428160202,
+ "n_contam_cut": 49,
+ "flux_med": 78.72682983398435,
+ "name": "4714 Toyohiro (1989 SH)",
+ "V_pred_med": 16.50078896431839,
+ "alpha_range": [
+  18.868790606163962,
+  19.18072254735632
+ ],
+ "n_edge": 0,
+ "ctrl_mad_mag": [
+  0.4903791513878496,
+  0.16348396601965237,
+  0.13752458747032503,
+  0.2019547393352312
+ ],
+ "n_used": 177,
+ "arc_days": 1.2224149581825259,
+ "mag_err_med": 0.09423921290493657,
+ "inst_mag_med": -4.837376877750127,
+ "status": "ok",
+ "cadence_min": 10.00157917595061,
+ "f_lc": 2.5465984191066973,
+ "snr": 13.377421638578962,
+ "amp_peak": 0.14658413957657146,
+ "second_f": 5.153732746666299,
+ "second_ratio": 0.35740939960457524,
+ "ctrl_ratio": 0.38702308573305716,
+ "n_rejected_by_ctrl": 0,
+ "rejected_f": [],
+ "P_double_h": 18.84867266070069,
+ "P_single_h": 9.424336330350345,
+ "p_odd": 3.745731586913611e-70,
+ "amp_pp": 0.5508193047938048,
+ "resid_rms": 0.11906394959381603,
+ "chi2_red": 0.3893497523221218,
+ "halves_agree": [
+  null,
+  null
+ ],
+ "pixel_alias": false,
+ "v_px_d": [
+  15.399210926859837,
+  9.98314117167233
+ ],
+ "period_limited": true,
+ "alias_bad": false,
+ "ctrl_bad": false,
+ "ratio_2f": 0.3579057977602201,
+ "ratio_halff": 1.5589731262630535,
+ "ambig_half": false,
+ "ambig_double": true,
+ "quality": "C"
+}
