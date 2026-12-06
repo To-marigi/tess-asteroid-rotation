@@ -1,0 +1,5 @@
+num,category,n_sources,sources
+4137,ext_discordant,3,Carry+2024 (SsODNet) 13.662 h (15.098); DAMIT model 18205 208.36 h (0.990); DAMIT model 18206 208.37 h (0.990); Durech&Hanus2026 (full) 208.36 h (0.990)
+6661,ext_agree,2,DAMIT model 4353 7.5327 h (1.000); Ďurech+2022a (SsODNet) 7.5327 h (1.000)
+7574,ext_discordant,4,DAMIT model 19996 18.405 h (1.001); DAMIT model 19997 18.405 h (1.001); Durech&Hanus2026 (full) 18.405 h (1.001); McNeill+2023 (TESS) 29.627 h (0.622)
+19144,ext_agree,3,DAMIT model 24423 10.576 h (1.000); DAMIT model 24424 10.576 h (1.000); Durech&Hanus2026 (full) 10.576 h (1.000)

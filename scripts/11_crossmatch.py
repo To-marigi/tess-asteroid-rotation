@@ -14,13 +14,17 @@
 
 入力: results/s44_cam1_firm_unmeasured.csv（05_merge.py）
 出力: results/crossmatch_ext.csv（天体 × 出典の 1 行）、results/crossmatch_ext_summary.csv（天体ごとの区分）
+引数（2026-12-06 追加。照合の中身は変えない）:
+  python scripts/11_crossmatch.py                       # 上のカメラ 1 の入出力（公開 v1.0 の根拠）
+  python scripts/11_crossmatch.py --src results/s44_cam2_firm_unmeasured.csv --out results/crossmatch_ext_cam2.csv
+    → results/crossmatch_ext_cam2.csv と results/crossmatch_ext_cam2_summary.csv
 区分:
   unmeasured       どの出典にも周期が無い
   ext_agree        出典に周期があり、どれかが 1% 以内で一致し、食い違う出典が無い
   ext_discordant   1% 以内で一致しない出典がある（一致する出典があっても、ここに入れる）
   ext_unknown_src  出典の分からない周期（Carry+2024 の A-M 解）だけがある
 """
-import json, re, sys, time, urllib.parse, urllib.request
+import json, re, sys, time, argparse, urllib.parse, urllib.request
 from pathlib import Path
 import pandas as pd
 
@@ -133,7 +137,12 @@ def num_of(v):
 
 
 def main():
-    U = pd.read_csv(SRC, encoding="utf-8-sig")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--src", default=str(SRC)); ap.add_argument("--out", default=str(OUT))
+    a = ap.parse_args()
+    out = Path(a.out)
+    outs = OUTS if out == OUT else out.with_name(out.stem + "_summary.csv")
+    U = pd.read_csv(a.src, encoding="utf-8-sig")
     nums = set(U["num"].astype(int))
     by_name = {key(nm): int(n) for n, nm in zip(U["num"], U["name"])}
     rows = []
@@ -179,7 +188,7 @@ def main():
     X["agree_1pct"] = (X["ratio"] - 1).abs() < 0.01
     X["unknown_src"] = X["source"].str.startswith("Carry+2024")
     X = X.sort_values(["num", "source"])
-    X.to_csv(OUT, index=False)
+    X.to_csv(out, index=False)
     S = []
     for n in sorted(nums):
         x = X[X["num"] == n]
@@ -195,7 +204,7 @@ def main():
         S.append(dict(num=n, category=cat, n_sources=len(k),
                       sources="; ".join(f"{r.source} {r.P_ext_h:.5g} h ({r.ratio:.3f})" for r in x.itertuples())))
     S = pd.DataFrame(S)
-    S.to_csv(OUTS, index=False)
+    S.to_csv(outs, index=False)
     print(S["category"].value_counts().to_string())
     print(S[S["category"] != "unmeasured"].to_string(index=False))
 
