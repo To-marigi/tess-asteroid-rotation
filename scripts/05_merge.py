@@ -3,6 +3,8 @@
   python scripts/05_merge.py pop  data/pop_s44_c1_d1_v17.csv data/pop_s44_c1_d2_v17.csv data/pop_s44_c1_d3_v17.csv \
          --out data/pop_s44_c1_d123_v17.csv
       → 和集合の母集団（in_ccds 列にどの CCD の母集団に入ったか）。04_census.py にそのまま渡せる。
+      --exclude-pops <csv...> を付けると、そこに入っている番号を除く（S44 カメラ 2〜4 の帰属規則、2026-12-06：
+      1 天体は最初に列挙されたカメラで 1 回だけ数える）。除いた番号は .meta.json の excluded に残す。
   python scripts/05_merge.py ledger results/pop_s44_c1_d4_v17_census.csv results/pop_s44_c1_d123_v17_census.csv \
          --pops data/pop_s44_c1_d1_v17.csv data/pop_s44_c1_d2_v17.csv data/pop_s44_c1_d3_v17.csv data/pop_s44_c1_d4_v17.csv \
          --out results/s44_cam1_ledger.csv
@@ -22,7 +24,7 @@ def ccd_of(path):
     return f"{m.group(1)}-{m.group(2)}" if m else Path(path).stem
 
 
-def merge_pop(files, out):
+def merge_pop(files, out, exclude_pops=()):
     parts = []
     for f in files:
         d = pd.read_csv(f); d["in_ccds"] = ccd_of(f); parts.append(d)
@@ -34,8 +36,15 @@ def merge_pop(files, out):
     if "tesscut_confirmed" in A:
         U["tesscut_confirmed"] = g["tesscut_confirmed"].any()
     U = U.reset_index().sort_values("V_min")
+    excl = set()
+    for f in exclude_pops:
+        excl |= set(pd.read_csv(f)["num"].astype(int))
+    dropped = sorted(int(n) for n in U["num"] if int(n) in excl)
+    n_before = len(U)
+    U = U[~U["num"].astype(int).isin(excl)]
     U.to_csv(out, index=False)
     meta = dict(inputs=[str(f) for f in files], n_each={ccd_of(f): int(len(pd.read_csv(f))) for f in files},
+                n_union_before_exclude=n_before, exclude_pops=[str(f) for f in exclude_pops], excluded=dropped,
                 n_union=len(U), n_multi_ccd=int(U["in_ccds"].str.contains(";").sum()),
                 created=datetime.datetime.now().isoformat(timespec="seconds"))
     Path(out).with_suffix(".meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1), encoding="utf-8")
@@ -101,8 +110,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("mode", choices=["pop", "ledger"]); ap.add_argument("files", nargs="+")
     ap.add_argument("--pops", nargs="*", default=[]); ap.add_argument("--out", required=True)
+    ap.add_argument("--exclude-pops", nargs="*", default=[], help="pop モードで、これらの母集団にいる番号を除く")
     a = ap.parse_args()
     if a.mode == "pop":
-        merge_pop(a.files, a.out)
+        merge_pop(a.files, a.out, a.exclude_pops)
     else:
         merge_ledger(a.files, a.pops, a.out)
