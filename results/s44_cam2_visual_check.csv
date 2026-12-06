@@ -1,6 +1,6 @@
 ﻿num,name,P_double_h,lcdb_P,lcdb_U,firm,heldout,reason,plot,visual_note
-521,Brixia,56.9318,28.479,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/521_s0044.png,
-106,Dione,32.7074,16.21,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/106_s0044.png,
-308,Polyxo,8.0207,12.031,3,True,True,検証組の確かな周期で LCDB と不一致（比 0.667）,results/one/plots/308_s0044.png,
-4137,Crabtree,206.2746,13.6621,1+,True,False,外部照合 ext_discordant：DAMIT・Ďurech&Hanuš2026 の 208.36 h と比 0.990（1% の境目の外）、LCDB U=1+ 13.66 h とは不一致,results/one/plots/4137_s0044.png,
-7574,1989 WO1,18.4313,,,True,False,外部照合 ext_discordant：DAMIT・Ďurech&Hanuš2026 の 18.405 h とは一致、McNeill+2023 の 29.63 h とは不一致,results/one/plots/7574_s0044.png,
+521,Brixia,56.9318,28.479,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/521_s0044.png,著者が目視（2026-12-06）。個別の所見の申告なし
+106,Dione,32.7074,16.21,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/106_s0044.png,著者が目視（2026-12-06）。個別の所見の申告なし
+308,Polyxo,8.0207,12.031,3,True,True,検証組の確かな周期で LCDB と不一致（比 0.667）,results/one/plots/308_s0044.png,著者が目視（2026-12-06）。個別の所見の申告なし
+4137,Crabtree,206.2746,13.6621,1+,True,False,外部照合 ext_discordant：DAMIT・Ďurech&Hanuš2026 の 208.36 h と比 0.990（1% の境目の外）、LCDB U=1+ 13.66 h とは不一致,results/one/plots/4137_s0044.png,著者が目視（2026-12-06）。個別の所見の申告なし
+7574,1989 WO1,18.4313,,,True,False,外部照合 ext_discordant：DAMIT・Ďurech&Hanuš2026 の 18.405 h とは一致、McNeill+2023 の 29.63 h とは不一致,results/one/plots/7574_s0044.png,著者が目視（2026-12-06）。個別の所見の申告なし
