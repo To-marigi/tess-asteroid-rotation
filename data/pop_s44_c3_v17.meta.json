@@ -1,0 +1,30 @@
+{
+ "inputs": [
+  "data/pop_s44_c3_d1_v17.csv",
+  "data/pop_s44_c3_d2_v17.csv",
+  "data/pop_s44_c3_d3_v17.csv",
+  "data/pop_s44_c3_d4_v17.csv"
+ ],
+ "n_each": {
+  "3-1": 29,
+  "3-2": 34,
+  "3-3": 27,
+  "3-4": 44
+ },
+ "n_union_before_exclude": 123,
+ "exclude_pops": [
+  "data/pop_s44_c1_d1_v17.csv",
+  "data/pop_s44_c1_d2_v17.csv",
+  "data/pop_s44_c1_d3_v17.csv",
+  "data/pop_s44_c1_d4_v17.csv",
+  "data/practice_s44_u3.csv",
+  "data/pop_s44_c2_d1_v17.csv",
+  "data/pop_s44_c2_d2_v17.csv",
+  "data/pop_s44_c2_d3_v17.csv",
+  "data/pop_s44_c2_d4_v17.csv"
+ ],
+ "excluded": [],
+ "n_union": 123,
+ "n_multi_ccd": 11,
+ "created": "2026-12-06T23:24:55"
+}
