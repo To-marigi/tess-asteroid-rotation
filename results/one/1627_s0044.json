@@ -70,5 +70,9 @@
  "period_limited": false,
  "alias_bad": false,
  "ctrl_bad": false,
+ "ratio_2f": 0.19698355354005917,
+ "ratio_halff": 0.18397915693388162,
+ "ambig_half": false,
+ "ambig_double": false,
  "quality": "C"
 }
