@@ -21,6 +21,7 @@ CCD ごとに、1 日ごとの各時刻で SkyBoT の予報位置が CCD 上に�
 | `05_merge.py` | CCD ごとの母集団・台帳の統合（番号で重複を除く） |
 | `06_period_err.py` 〜 `10_half_peaks.py` | 周期の誤差、提出用の表・図の一覧、前後半の点検 |
 | `11_crossmatch.py` | LCDB 以外のカタログ（DAMIT、Ďurech & Hanuš 2026、SsODNet、VizieR の 28 表）との照合 |
+| `12_alcdef.py` | 確かな周期の 182 天体のライトカーブを ALCDEF 形式で書き出す（`results/alcdef/`）。2026-12-03 のコミット `4208f51` の ALCDEF ファイルは検証前の古い版で、2026-12-06 に作り直した |
 
 ```
 python scripts/01_lcdb.py

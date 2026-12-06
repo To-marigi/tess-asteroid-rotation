@@ -1,11 +1,12 @@
 STARTMETADATA
 OBJECTNUMBER=43645
 OBJECTNAME=2002 EM73
+MPCDESIG=2002 EM73
 SESSIONDATE=2021-10-17
-SESSIONTIME=23:24:55
+SESSIONTIME=19:43:54
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -27,13 +28,13 @@ LTCDAYS=-0.005239
 PHASE=+10.84
 PABL=38.8
 PABB=-5.7
-OBJECTRA=02 55 02.1
-OBJECTDEC=+08 47 08.9
+OBJECTRA=02:55.0
+OBJECTDEC=+08 47
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.189929|-5.5940|0.1067
 DATA=2459500.196874|-5.5585|0.1485
@@ -1289,11 +1290,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=43645
 OBJECTNAME=2002 EM73
+MPCDESIG=2002 EM73
 SESSIONDATE=2021-10-27
-SESSIONTIME=13:47:42
+SESSIONTIME=12:44:31
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -1315,13 +1317,13 @@ LTCDAYS=-0.005136
 PHASE=+6.56
 PABL=40.0
 PABB=-7.0
-OBJECTRA=02 50 40.6
-OBJECTDEC=+06 28 42.5
+OBJECTRA=02:50.7
+OBJECTDEC=+06 29
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.433645|-5.5744|0.1404
 DATA=2459513.440590|-5.6737|0.1165
@@ -1726,11 +1728,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=46780
 OBJECTNAME=1998 HH52
+MPCDESIG=1998 HH52
 SESSIONDATE=2021-10-16
-SESSIONTIME=11:44:00
+SESSIONTIME=08:45:18
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -1752,13 +1755,13 @@ LTCDAYS=-0.004230
 PHASE=+14.99
 PABL=41.5
 PABB=-0.3
-OBJECTRA=03 06 42.4
-OBJECTDEC=+17 07 32.7
+OBJECTRA=03:06.7
+OBJECTDEC=+17 08
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.190988|-5.5067|0.0833
 DATA=2459500.197933|-5.5880|0.0617
@@ -2566,11 +2569,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=46780
 OBJECTNAME=1998 HH52
+MPCDESIG=1998 HH52
 SESSIONDATE=2021-10-31
-SESSIONTIME=14:08:03
+SESSIONTIME=08:15:55
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -2592,13 +2596,13 @@ LTCDAYS=-0.004169
 PHASE=+4.50
 PABL=43.5
 PABB=+1.2
-OBJECTRA=02 50 47.4
-OBJECTDEC=+18 14 14.5
+OBJECTRA=02:50.8
+OBJECTDEC=+18 14
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.254059|-5.9534|0.0513
 DATA=2459513.261004|-5.9020|0.0562
@@ -3876,11 +3880,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=52439
 OBJECTNAME=1994 QL
+MPCDESIG=1994 QL
 SESSIONDATE=2021-10-17
-SESSIONTIME=23:45:56
+SESSIONTIME=19:58:15
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -3902,13 +3907,13 @@ LTCDAYS=-0.005083
 PHASE=+18.84
 PABL=50.4
 PABB=-3.6
-OBJECTRA=03 54 27.4
-OBJECTDEC=+15 27 27.9
+OBJECTRA=03:54.5
+OBJECTDEC=+15 27
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.210168|-5.3957|0.0682
 DATA=2459500.217113|-5.3526|0.0715
@@ -5091,11 +5096,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=52439
 OBJECTNAME=1994 QL
+MPCDESIG=1994 QL
 SESSIONDATE=2021-10-28
-SESSIONTIME=11:10:24
+SESSIONTIME=05:49:20
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -5117,13 +5123,13 @@ LTCDAYS=-0.004876
 PHASE=+11.79
 PABL=50.8
 PABB=-0.6
-OBJECTRA=03 38 31.4
-OBJECTDEC=+18 38 53.4
+OBJECTRA=03:38.5
+OBJECTDEC=+18 39
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.259810|-6.4217|0.0671
 DATA=2459513.440378|-6.2676|0.1658
@@ -5665,11 +5671,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=52439
 OBJECTNAME=1994 QL
+MPCDESIG=1994 QL
 SESSIONDATE=2021-11-03
-SESSIONTIME=06:46:04
+SESSIONTIME=05:19:42
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -5691,13 +5698,13 @@ LTCDAYS=-0.004834
 PHASE=+7.44
 PABL=50.8
 PABB=+1.1
-OBJECTRA=03 26 59.6
-OBJECTDEC=+20 19 36.7
+OBJECTRA=03:27.0
+OBJECTDEC=+20 20
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459520.253225|-5.3889|0.1703
 DATA=2459520.260170|-5.4424|0.1292
@@ -6084,11 +6091,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=66268
 OBJECTNAME=1999 JJ3
+MPCDESIG=1999 JJ3
 SESSIONDATE=2021-10-17
-SESSIONTIME=22:26:57
+SESSIONTIME=19:40:48
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -6110,13 +6118,13 @@ LTCDAYS=-0.006794
 PHASE=+17.39
 PABL=52.9
 PABB=-7.9
-OBJECTRA=04 05 37.9
-OBJECTDEC=+10 41 08.1
+OBJECTRA=04:05.6
+OBJECTDEC=+10 41
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.187601|-5.5544|0.1928
 DATA=2459500.194546|-5.6510|0.1824
@@ -7332,11 +7340,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=66268
 OBJECTNAME=1999 JJ3
+MPCDESIG=1999 JJ3
 SESSIONDATE=2021-10-31
-SESSIONTIME=06:29:36
+SESSIONTIME=07:22:08
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -7358,13 +7367,13 @@ LTCDAYS=-0.006473
 PHASE=+10.98
 PABL=54.1
 PABB=-7.6
-OBJECTRA=03 56 34.1
-OBJECTDEC=+10 24 48.2
+OBJECTRA=03:56.6
+OBJECTDEC=+10 25
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.202582|-5.7486|0.1598
 DATA=2459513.209527|-5.7611|0.1257
@@ -8850,11 +8859,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=69267
 OBJECTNAME=1988 RO6
+MPCDESIG=1988 RO6
 SESSIONDATE=2021-10-17
-SESSIONTIME=22:39:58
+SESSIONTIME=20:47:10
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -8876,13 +8886,13 @@ LTCDAYS=-0.006441
 PHASE=+13.00
 PABL=44.6
 PABB=+6.7
-OBJECTRA=03 03 25.6
-OBJECTDEC=+26 17 04.0
+OBJECTRA=03:03.4
+OBJECTDEC=+26 17
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.278973|-5.1495|0.2492
 DATA=2459500.285918|-5.2669|0.2082
@@ -10057,11 +10067,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=69267
 OBJECTNAME=1988 RO6
+MPCDESIG=1988 RO6
 SESSIONDATE=2021-10-31
-SESSIONTIME=09:40:44
+SESSIONTIME=06:37:56
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -10083,13 +10094,13 @@ LTCDAYS=-0.006235
 PHASE=+6.65
 PABL=45.6
 PABB=+7.3
-OBJECTRA=02 50 15.6
-OBJECTDEC=+26 22 39.2
+OBJECTRA=02:50.3
+OBJECTDEC=+26 23
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.203315|-5.8914|0.0705
 DATA=2459513.210260|-5.7826|0.0738
@@ -11456,11 +11467,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=97079
 OBJECTNAME=1999 VO36
+MPCDESIG=1999 VO36
 SESSIONDATE=2021-10-18
-SESSIONTIME=14:48:05
+SESSIONTIME=10:35:51
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -11482,13 +11494,13 @@ LTCDAYS=-0.009542
 PHASE=+15.89
 PABL=60.0
 PABB=-3.8
-OBJECTRA=04 27 40.7
-OBJECTDEC=+17 11 56.0
+OBJECTRA=04:27.7
+OBJECTDEC=+17 12
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.440862|-6.7398|0.2613
 DATA=2459500.447807|-6.5193|0.3296
@@ -12756,11 +12768,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=97079
 OBJECTNAME=1999 VO36
+MPCDESIG=1999 VO36
 SESSIONDATE=2021-10-31
-SESSIONTIME=04:27:17
+SESSIONTIME=02:12:54
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -12782,13 +12795,13 @@ LTCDAYS=-0.008907
 PHASE=+11.29
 PABL=60.9
 PABB=-2.9
-OBJECTRA=04 21 10.3
-OBJECTDEC=+17 53 21.9
+OBJECTRA=04:21.2
+OBJECTDEC=+17 53
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.352204|-7.0309|0.1616
 DATA=2459513.359149|-7.3727|0.1382
@@ -14128,11 +14141,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=97277
 OBJECTNAME=1999 XJ144
+MPCDESIG=1999 XJ144
 SESSIONDATE=2021-10-17
-SESSIONTIME=22:38:53
+SESSIONTIME=20:45:41
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -14154,13 +14168,13 @@ LTCDAYS=-0.007467
 PHASE=+12.03
 PABL=44.6
 PABB=-8.5
-OBJECTRA=03 22 52.2
-OBJECTDEC=+07 27 50.9
+OBJECTRA=03:22.9
+OBJECTDEC=+07 28
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.277924|-6.7509|0.2286
 DATA=2459500.284869|-6.7521|0.1903
@@ -15421,11 +15435,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=97277
 OBJECTNAME=1999 XJ144
+MPCDESIG=1999 XJ144
 SESSIONDATE=2021-10-31
-SESSIONTIME=09:25:40
+SESSIONTIME=07:21:33
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -15447,13 +15462,13 @@ LTCDAYS=-0.007207
 PHASE=+5.94
 PABL=45.4
 PABB=-7.4
-OBJECTRA=03 11 01.7
-OBJECTDEC=+07 57 46.0
+OBJECTRA=03:11.0
+OBJECTDEC=+07 58
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.202327|-6.3906|0.0683
 DATA=2459513.209272|-6.3690|0.0793
@@ -16979,11 +16994,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=103009
 OBJECTNAME=1999 XW101
+MPCDESIG=1999 XW101
 SESSIONDATE=2021-10-17
-SESSIONTIME=16:50:28
+SESSIONTIME=22:17:12
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -17005,13 +17021,13 @@ LTCDAYS=-0.006432
 PHASE=+13.33
 PABL=45.7
 PABB=-3.1
-OBJECTRA=03 23 49.3
-OBJECTDEC=+14 32 04.7
+OBJECTRA=03:23.8
+OBJECTDEC=+14 32
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459500.403965|-5.0374|0.2004
 DATA=2459500.410910|-4.7827|0.2279
@@ -18346,11 +18362,12 @@ ENDDATA
 STARTMETADATA
 OBJECTNUMBER=103009
 OBJECTNAME=1999 XW101
+MPCDESIG=1999 XW101
 SESSIONDATE=2021-10-31
-SESSIONTIME=15:22:24
+SESSIONTIME=09:58:08
 OBSERVERS=Osaki, K.
 CONTACTNAME=K. Osaki
-CONTACTINFO=https://orcid.org/0009-0003-9256-7089
+CONTACTINFO=ORCID iD: 0009-0003-9256-7089
 FACILITY=NASA Transiting Exoplanet Survey Satellite (TESS)
 MPCCODE=C57
 TELESCOPE=TESS 10.5-cm f/1.4 camera
@@ -18372,13 +18389,13 @@ LTCDAYS=-0.006109
 PHASE=+5.97
 PABL=47.2
 PABB=-2.6
-OBJECTRA=03 14 15.9
-OBJECTDEC=+14 31 17.7
+OBJECTRA=03:14.3
+OBJECTDEC=+14 31
 COMMENT=Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.
 COMMENT=The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.
 COMMENT=Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.
-COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).
-COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.
+COMMENT=Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.
+COMMENT=No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.
 ENDMETADATA
 DATA=2459513.397853|-5.4156|0.1306
 DATA=2459513.404798|-5.5631|0.1108

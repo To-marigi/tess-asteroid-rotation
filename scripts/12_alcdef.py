@@ -2,7 +2,14 @@
 
 仕様の出どころ：別スレッドがまとめた仕様メモ（標準 v2.3.0 と、Landi 2026 の TESS-FFI カタログ
 （doi:10.5281/zenodo.21446076）の実ファイルに倣ったもの）。著者の判断（2026-12-03）：
-  範囲＝確かな周期の 182 天体、CONTACTINFO＝ORCID の URL、SUBMITPDS=TRUE、DIFFERMAGS=FALSE・STANDARD=INTERNAL。
+  範囲＝確かな周期の 182 天体、CONTACTINFO＝ORCID、SUBMITPDS=TRUE、DIFFERMAGS=FALSE・STANDARD=INTERNAL。
+2026-12-06 修正：アップロードを試しながら別スレッドが直した「第 5 版」（検証ツールで全ブロック OK）に合わせた。
+  - SESSIONDATE/SESSIONTIME：ブロックの最初と最後の JD の中点（UTC、秒に丸める）。前は全点の平均だった。
+  - CONTACTINFO："ORCID iD: 0009-0003-9256-7089"（URL の形は検証で弾かれた）。
+  - OBJECTRA は HH:MM.M、OBJECTDEC は ±DD MM（分は四捨五入、59.95 以上は度に繰り上げ）。
+  - 仮符号しかない天体（OBJECTNAME が「1994 UP11」の形）には、OBJECTNAME の直後に同じ値の MPCDESIG を入れる。
+  - COMMENT に「@」と DOI の文字列を入れない（"Zenodo record 24752571" と書く）。
+  - UCORMAG・LTCDAYS・PHASE などの暦の値は、第 5 版と同じく全点の平均時刻で引いたまま（中点との差は数時間以内で、値の差はごく小さい）。
 
 データについて（仕様メモと違う点を含む）
 - 入力は results/one/<num>_s0044_lc.csv（t, m, merr）。m は 5 log10(rΔ) を各点で引いた機器等級（ゼロ点任意）で、
@@ -20,6 +27,7 @@
 出力: results/alcdef/alcdef_s44_cam1_firm_partNN.txt（1 ファイル 1 MB 未満。天体の途中では切らない）、results/alcdef/blocks.csv（ブロックの一覧と自前の検証結果）
 """
 import json
+import re
 import sys
 from pathlib import Path
 import numpy as np
@@ -31,20 +39,21 @@ ONE = ROOT / "results" / "one"
 OUTD = ROOT / "results" / "alcdef"
 EPH = OUTD / "ephem"
 GAP_D = 1.0
+PROV = re.compile(r"^\d{4} [A-Z]{2}\d*$")    # 仮符号の形（例 1994 UP11）
 AU_LT_S = 499.004784          # 1 au の光行時間（秒）。02_one.py と同じ値
 
 COMMENTS = [
     "Magnitudes are in the TESS band (T), a broad red bandpass closest to Cousins I; they are therefore reported as MAGBAND=I.",
     "The zero point of the magnitudes is arbitrary (instrumental); only the relative variations are meaningful.",
     "Difference-imaging photometry of TESS FFI cutouts (TESScut, 10-min cadence): per-pixel median template subtraction, local annulus background, 2-px aperture.",
-    "Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point (500@-95).",
-    "No trend removal was applied to these values. Census, periods and method: Osaki, doi:10.5281/zenodo.24752571.",
+    "Magnitudes were corrected to unit distance point by point (5*log10(r*Delta)) and times for light travel time, using JPL Horizons ephemerides for the TESS vantage point.",
+    "No trend removal was applied to these values. Census, periods and method: Osaki, Zenodo record 24752571.",
 ]
 
 BASE = [
     ("OBSERVERS", "Osaki, K."),
     ("CONTACTNAME", "K. Osaki"),
-    ("CONTACTINFO", "https://orcid.org/0009-0003-9256-7089"),
+    ("CONTACTINFO", "ORCID iD: 0009-0003-9256-7089"),
     ("FACILITY", "NASA Transiting Exoplanet Survey Satellite (TESS)"),
     ("MPCCODE", "C57"),
     ("TELESCOPE", "TESS 10.5-cm f/1.4 camera"),
@@ -108,29 +117,34 @@ def main():
             E = ephem(n, round(tdb_mean, 5))
             ucor = -5.0 * np.log10(E["r"] * E["delta"])
             ltc = -E["delta"] * AU_LT_S / 86400.0
-            iso = Time(jd_mean, format="jd", scale="utc").iso      # yyyy-mm-dd hh:mm:ss.sss
+            jd_mid = float((jd[0] + jd[-1]) / 2)               # 最初と最後の中点（第 5 版の定義）
+            t_mid = Time(jd_mid, format="jd", scale="utc")
+            iso = Time(round(t_mid.unix), format="unix", scale="utc").iso   # 秒に丸める
             sdate, stime = iso[:10], iso[11:19]
-            # 15 分の照合（SESSIONDATE/TIME から作った JD と データの平均 JD）
+            # 15 分の照合（SESSIONDATE/TIME から作った JD と、ブロックの最初と最後の中点）
             jd_sess = Time(f"{sdate} {stime}", scale="utc").jd
-            ok15 = abs(jd_sess - jd_mean) * 1440 < 15
+            ok15 = abs(jd_sess - jd_mid) * 1440 < 15     # 第 5 版の定義（中点）との照合。検証ツールはこの形で通った
             name = str(r["name"])
-            blk = ["STARTMETADATA", f"OBJECTNUMBER={n}", f"OBJECTNAME={name}",
-                   f"SESSIONDATE={sdate}", f"SESSIONTIME={stime}"]
+            blk = ["STARTMETADATA", f"OBJECTNUMBER={n}", f"OBJECTNAME={name}"]
+            if PROV.match(name):
+                blk += [f"MPCDESIG={name}"]
+            blk += [f"SESSIONDATE={sdate}", f"SESSIONTIME={stime}"]
             blk += [f"{a}={b}" for a, b in BASE]
             blk += [f"UCORMAG={ucor:+.3f}", f"LTCDAYS={ltc:+.6f}", f"PHASE={E['alpha']:+.2f}"]
             if E.get("PABLon") is not None and E.get("PABLat") is not None:
                 blk += [f"PABL={E['PABLon']:.1f}", f"PABB={E['PABLat']:+.1f}"]
-            blk += [f"OBJECTRA={ra_hms(E['RA'])}"]
-            blk += [f"OBJECTDEC={dec_dms(E['DEC'])}"]
+            blk += [f"OBJECTRA={ra_hm(E['RA'])}"]
+            blk += [f"OBJECTDEC={dec_dm(E['DEC'])}"]
             blk += [f"COMMENT={c}" for c in COMMENTS]
             blk += ["ENDMETADATA"]
             blk += [f"DATA={j:.6f}|{m_:.4f}|{e_:.4f}" for j, m_, e_ in zip(jd, mag, err)]
             blk += ["ENDDATA"]
             assert all(len(x) <= 255 for x in blk), n
+            assert not any("@" in x for x in blk), n
             assert sum(len(c) for c in COMMENTS) < 2048
             blocks.append(blk); block_obj.append(n)
             rows.append(dict(num=n, name=name, block=k + 1, n_points=len(idx), jd_first=float(jd[0]), jd_last=float(jd[-1]),
-                             session=f"{sdate} {stime}", minutes_off=abs(jd_sess - jd_mean) * 1440, within_15min=ok15,
+                             session=f"{sdate} {stime}", minutes_off=abs(jd_sess - jd_mid) * 1440, within_15min=ok15, minutes_from_mean=abs(jd_sess - jd_mean) * 1440,
                              UCORMAG=round(ucor, 3), LTCDAYS=round(ltc, 6), max_gap_d=float(np.diff(jd).max()) if len(jd) > 1 else 0.0))
     OUTD.mkdir(parents=True, exist_ok=True)
     for old in OUTD.glob("alcdef_s44_cam1_firm*.txt"):
@@ -157,6 +171,27 @@ def main():
     print(f"{B['num'].nunique()} objects, {len(B)} blocks, {int(B['n_points'].sum())} points -> {len(parts)} files, "
           f"max {max(sizes)/1e6:.2f} MB (files over 1 MB: {sum(s >= 1_000_000 for s in sizes)})")
     print("all blocks within 15 min:", bool(B["within_15min"].all()), " max gap inside a block (d):", round(B["max_gap_d"].max(), 3))
+
+
+def ra_hm(deg):
+    """HH:MM.M（第 5 版の形）。秒→分の小数 1 桁。"""
+    h = deg / 15.0
+    hh = int(h); mins = round((h - hh) * 60, 1)
+    if mins >= 60.0:
+        hh, mins = (hh + 1) % 24, 0.0
+    return f"{hh:02d}:{mins:04.1f}"
+
+
+def dec_dm(deg):
+    """±DD MM（第 5 版の形）。分は四捨五入、59.95 以上は度に繰り上げ。"""
+    s = "+" if deg >= 0 else "-"
+    a = abs(deg); dd = int(a); mins = (a - dd) * 60
+    if mins >= 59.95:
+        dd += 1; mins = 0.0
+    m = int(round(mins))
+    if m == 60:
+        dd += 1; m = 0
+    return f"{s}{dd:02d} {m:02d}"
 
 
 def ra_hms(deg):
