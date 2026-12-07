@@ -1,2 +1,2 @@
 ﻿num,name,P_double_h,lcdb_P,lcdb_U,firm,heldout,reason,plot,visual_note
-487,Venetia,26.723,13.34,3,True,True,検証組の確かな周期で LCDB と不一致（比 2.003）,results/one/plots/487_s0044.png,著者が目視（2026-12-07）。個別の所見の申告なし
+487,Venetia,26.723,13.34,3,True,True,検証組の確かな周期で LCDB と不一致（比 2.003）,results/one/plots/487_s0044.png,著者が目視（2026-12-07）：「変光星っぽい」（一山の P=13.36 h で折ると正弦波に近い形）。格付けは変えない
