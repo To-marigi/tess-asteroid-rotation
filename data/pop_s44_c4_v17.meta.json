@@ -1,0 +1,49 @@
+{
+ "inputs": [
+  "data/pop_s44_c4_d1_v17.csv",
+  "data/pop_s44_c4_d2_v17.csv",
+  "data/pop_s44_c4_d3_v17.csv",
+  "data/pop_s44_c4_d4_v17.csv"
+ ],
+ "n_each": {
+  "4-1": 37,
+  "4-2": 38,
+  "4-3": 43,
+  "4-4": 41
+ },
+ "n_union_before_exclude": 133,
+ "exclude_pops": [
+  "data/pop_s44_c1_d1_v17.csv",
+  "data/pop_s44_c1_d2_v17.csv",
+  "data/pop_s44_c1_d3_v17.csv",
+  "data/pop_s44_c1_d4_v17.csv",
+  "data/practice_s44_u3.csv",
+  "data/pop_s44_c2_d1_v17.csv",
+  "data/pop_s44_c2_d2_v17.csv",
+  "data/pop_s44_c2_d3_v17.csv",
+  "data/pop_s44_c2_d4_v17.csv",
+  "data/pop_s44_c3_d1_v17.csv",
+  "data/pop_s44_c3_d2_v17.csv",
+  "data/pop_s44_c3_d3_v17.csv",
+  "data/pop_s44_c3_d4_v17.csv"
+ ],
+ "excluded": [
+  7,
+  179,
+  351,
+  762,
+  851,
+  925,
+  953,
+  1448,
+  1852,
+  1883,
+  2087,
+  2928,
+  5331,
+  13249
+ ],
+ "n_union": 119,
+ "n_multi_ccd": 26,
+ "created": "2026-12-07T20:14:42"
+}
