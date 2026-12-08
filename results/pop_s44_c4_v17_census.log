@@ -1,0 +1,251 @@
+対象 119、済み 0、残り 119
+  [1/119] 11 ok q=A P=27.4313 snr=119.0
+  [2/119] 45 error q=None P=nan snr=nan
+  [3/119] 49 error q=None P=nan snr=nan
+  [4/119] 751 error q=None P=nan snr=nan
+  [5/119] 187 error q=None P=nan snr=nan
+  [6/119] 34 error q=None P=nan snr=nan
+  [7/119] 67 ok q=A P=15.8623 snr=145.6
+  [8/119] 68 error q=None P=nan snr=nan
+  [9/119] 20 error q=None P=nan snr=nan
+  [10/119] 190 ok q=A P=4.3472 snr=67.9
+  [11/119] 579 ok q=A P=32.5884 snr=105.9
+  [12/119] 62 ok q=B P=18.4603 snr=97.2
+  [13/119] 91 ok q=A P=6.0295 snr=71.9
+  [14/119] 146 error q=None P=nan snr=nan
+  [15/119] 618 ok q=A P=14.8048 snr=99.8
+  [16/119] 268 ok q=A P=7.8001 snr=94.9
+  [17/119] 371 ok q=A P=10.7377 snr=86.3
+  [18/119] 158 ok q=A P=14.2015 snr=173.6
+  [19/119] 161 ok q=A P=7.2809 snr=106.7
+  [20/119] 159857 error q=None P=nan snr=nan
+  [21/119] 235 ok q=A P=17.6229 snr=103.5
+  [22/119] 446 ok q=A P=15.7449 snr=234.3
+  [23/119] 398 ok q=A P=21.0273 snr=93.4
+  [24/119] 830 ok q=A P=170.6062 snr=185.4
+  [25/119] 635 ok q=A P=11.7926 snr=85.6
+  [26/119] 424 ok q=A P=20.0284 snr=60.8
+  [27/119] 379 ok q=A P=28.3074 snr=56.7
+  [28/119] 729 ok q=A P=25.1773 snr=62.6
+  [29/119] 589 ok q=A P=24.9230 snr=157.4
+  [30/119] 540 ok q=A P=9.3534 snr=64.6
+  [31/119] 102 error q=None P=nan snr=nan
+  [32/119] 292 no_cutout q=None P=nan snr=nan
+  [33/119] 499 ok q=A P=13.4903 snr=84.6
+  [34/119] 748 error q=None P=nan snr=nan
+  [35/119] 528 ok q=A P=7.3378 snr=109.3
+  [36/119] 1171 ok q=A P=11.0091 snr=108.5
+  [37/119] 859 ok q=B P=25.3749 snr=21.9
+  [38/119] 291 ok q=A P=4.3177 snr=48.4
+  [39/119] 411 ok q=A P=22.7369 snr=40.4
+  [40/119] 1071 ok q=A P=5.8193 snr=31.2
+  [41/119] 572 ok q=A P=5.6521 snr=51.0
+  [42/119] 791 ok q=A P=11.1682 snr=65.1
+  [43/119] 856 ok q=A P=12.0350 snr=86.4
+  [44/119] 284 ok q=A P=8.5598 snr=44.3
+  [45/119] 1306 ok q=A P=7.5253 snr=70.4
+  [46/119] 634 ok q=A P=11.7603 snr=70.2
+  [47/119] 4613 ok q=A P=5.3875 snr=38.1
+  [48/119] 1114 ok q=B P=20.2225 snr=37.2
+  [49/119] 255 ok q=B P=12.9528 snr=28.8
+  [50/119] 600 ok q=A P=5.8863 snr=89.0
+  [51/119] 252 ok q=A P=10.8648 snr=89.1
+  [52/119] 1351 ok q=A P=73.7319 snr=104.1
+  [53/119] 272 ok q=A P=3.8547 snr=95.1
+  [54/119] 1182 ok q=A P=29.8430 snr=154.3
+  [55/119] 897 ok q=A P=11.3008 snr=60.1
+  [56/119] 1587 ok q=A P=7.9732 snr=53.8
+  [57/119] 581 ok q=B P=24.7030 snr=10.5
+  [58/119] 1315 ok q=B P=19.1375 snr=33.0
+  [59/119] 1241 ok q=A P=8.6076 snr=106.6
+  [60/119] 314 ok q=B P=20.4270 snr=45.8
+  [61/119] 657 ok q=A P=15.9452 snr=51.8
+  [62/119] 1564 ok q=A P=6.0897 snr=26.5
+  [63/119] 1120 ok q=A P=3.8099 snr=31.7
+  [64/119] 406 ok q=A P=8.7894 snr=68.2
+  [65/119] 1167 ok q=A P=35.3117 snr=31.5
+  [66/119] 688 ok q=B P=47.2077 snr=20.3
+  [67/119] 1271 ok q=A P=7.5984 snr=45.6
+  [68/119] 1520 ok q=A P=18.6625 snr=51.2
+  [69/119] 2445 ok q=A P=3.5659 snr=55.4
+  [70/119] 1576 ok q=A P=6.8895 snr=34.4
+  [71/119] 1406 ok q=A P=3.5089 snr=32.1
+  [72/119] 1295 ok q=B P=26.4668 snr=48.4
+  [73/119] 3028 ok q=A P=9.6538 snr=40.8
+  [74/119] 4512 ok q=A P=22.0936 snr=96.8
+  [75/119] 400 ok q=A P=6.8691 snr=76.9
+  [76/119] 761 ok q=B P=57.8823 snr=54.8
+  [77/119] 1064 ok q=B P=8.6059 snr=25.1
+  [78/119] 3169 ok q=C P=106.9766 snr=15.1
+  [79/119] 1334 ok q=A P=6.2535 snr=56.9
+  [80/119] 1024 ok q=B P=107.3405 snr=33.7
+  [81/119] 254 ok q=A P=5.8941 snr=90.9
+  [82/119] 1234 ok q=A P=5.4227 snr=63.3
+  [83/119] 2069 ok q=B P=89.6697 snr=23.7
+  [84/119] 1166 ok q=B P=6.2957 snr=14.0
+  [85/119] 1641 ok q=B P=8.0319 snr=19.4
+  [86/119] 1207 error q=None P=nan snr=nan
+  [87/119] 1405 ok q=A P=6.0536 snr=22.1
+  [88/119] 2195 ok q=A P=2.8217 snr=38.7
+  [89/119] 518 ok q=A P=14.3094 snr=67.2
+  [90/119] 1721 ok q=B P=15.1479 snr=12.8
+  [91/119] 2068 ok q=B P=14.3274 snr=10.7
+  [92/119] 1664 ok q=B P=91.6084 snr=20.3
+  [93/119] 2312 ok q=B P=351.0873 snr=22.6
+  [94/119] 2067 ok q=C P=8.8380 snr=19.1
+  [95/119] 1163 ok q=B P=26.8258 snr=30.0
+  [96/119] 3578 ok q=B P=55.0584 snr=13.4
+  [97/119] 2590 ok q=B P=30.9678 snr=24.1
+  [98/119] 2808 ok q=C P=5.1604 snr=22.9
+  [99/119] 1854 ok q=A P=194.0024 snr=84.4
+  [100/119] 2976 ok q=B P=13.0583 snr=18.2
+  [101/119] 967 ok q=B P=26.5396 snr=20.1
+  [102/119] 1657 ok q=C P=27.8199 snr=14.8
+  [103/119] 1590 ok q=B P=15.6751 snr=12.8
+  [104/119] 3722 ok q=C P=40.2008 snr=19.6
+  [105/119] 5035 ok q=A P=9.4712 snr=43.0
+  [106/119] 3220 ok q=C P=14.8626 snr=12.4
+  [107/119] 930 error q=None P=nan snr=nan
+  [108/119] 1760 ok q=A P=6.5674 snr=56.4
+  [109/119] 1381 ok q=A P=5.2588 snr=65.3
+  [110/119] 1300 ok q=C P=46.5459 snr=10.0
+  [111/119] 553 ok q=B P=114.7479 snr=24.1
+  [112/119] 2690 ok q=C P=18.3817 snr=19.9
+  [113/119] 2787 ok q=A P=43.0625 snr=34.6
+  [114/119] 2693 ok q=C P=7.6985 snr=6.6
+  [115/119] 2387 ok q=A P=4.2984 snr=34.2
+  [116/119] 962 ok q=A P=5.4642 snr=20.4
+  [117/119] 4558 ok q=A P=117.9225 snr=52.0
+  [118/119] 1209 ok q=A P=8.4972 snr=32.3
+  [119/119] 1937 ok q=B P=109.6966 snr=31.4
+{
+ "pop": "data/pop_s44_c4_v17.csv",
+ "sector": 44,
+ "breakdown": {
+  "n_enumerated": 119,
+  "n_tesscut_confirmed": 112,
+  "n_no_cutout": 1,
+  "n_too_few_points": 0,
+  "n_error": 13,
+  "n_analyzed": 105,
+  "n_by_quality": {
+   "A": 69,
+   "B": 27,
+   "C": 9
+  },
+  "n_firm": 60,
+  "n_firm_unknown": 0,
+  "n_firm_v3": 56,
+  "n_firm_v3_unknown": 0,
+  "n_AB_unknown": 1,
+  "n_known": 117
+ },
+ "heldout": {
+  "n_heldout_enumerated": 94,
+  "n_heldout_analyzed": 81,
+  "reproduced_same_1pct": 54,
+  "harmonic": 11,
+  "other": 16,
+  "by_quality": {
+   "A": {
+    "n": 60,
+    "same": 52
+   },
+   "B": {
+    "n": 17,
+    "same": 2
+   },
+   "C": {
+    "n": 4,
+    "same": 0
+   },
+   "N": {
+    "n": 0,
+    "same": 0
+   }
+  },
+  "firm": {
+   "n": 51,
+   "same": 45
+  },
+  "firm_v3": {
+   "n": 47,
+   "same": 44
+  },
+  "removed_by_odd": {
+   "n": 4,
+   "same": 1,
+   "not_same": 3
+  },
+  "missed_by_lcdb_parse": {
+   "n_enumerated": 0,
+   "n_analyzed": 0,
+   "nums": [],
+   "reproduced_same_1pct": 0,
+   "firm": {
+    "n": 0,
+    "same": 0
+   }
+  }
+ },
+ "n": 119,
+ "status": {
+  "ok": 105,
+  "error": 13,
+  "no_cutout": 1
+ },
+ "quality": {
+  "A": 69,
+  "B": 27,
+  "null": 14,
+  "C": 9
+ },
+ "lcdb_match_by_quality": [
+  [
+   "A",
+   "double",
+   5
+  ],
+  [
+   "A",
+   "other",
+   7
+  ],
+  [
+   "A",
+   "same",
+   57
+  ],
+  [
+   "B",
+   "double",
+   4
+  ],
+  [
+   "B",
+   "other",
+   18
+  ],
+  [
+   "B",
+   "same",
+   4
+  ],
+  [
+   "C",
+   "double",
+   1
+  ],
+  [
+   "C",
+   "half",
+   1
+  ],
+  [
+   "C",
+   "other",
+   6
+  ]
+ ],
+ "created": "2026-12-08T20:14:55"
+}

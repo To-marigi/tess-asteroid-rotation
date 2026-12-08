@@ -1,0 +1,138 @@
+対象 119、済み 113、残り 6
+  [1/6] 68 ok q=A P=14.8520 snr=128.5
+  [2/6] 20 ok q=A P=8.1006 snr=145.9
+  [3/6] 49 ok q=A P=20.6956 snr=107.3
+  [4/6] 45 ok q=A P=11.3978 snr=134.6
+  [5/6] 751 ok q=A P=23.6775 snr=132.8
+  [6/6] 187 ok q=A P=10.6650 snr=140.2
+{
+ "pop": "data/pop_s44_c4_v17.csv",
+ "sector": 44,
+ "breakdown": {
+  "n_enumerated": 119,
+  "n_tesscut_confirmed": 112,
+  "n_no_cutout": 1,
+  "n_too_few_points": 0,
+  "n_error": 7,
+  "n_analyzed": 111,
+  "n_by_quality": {
+   "A": 75,
+   "B": 27,
+   "C": 9
+  },
+  "n_firm": 63,
+  "n_firm_unknown": 0,
+  "n_firm_v3": 59,
+  "n_firm_v3_unknown": 0,
+  "n_AB_unknown": 1,
+  "n_known": 117
+ },
+ "heldout": {
+  "n_heldout_enumerated": 94,
+  "n_heldout_analyzed": 87,
+  "reproduced_same_1pct": 59,
+  "harmonic": 12,
+  "other": 16,
+  "by_quality": {
+   "A": {
+    "n": 66,
+    "same": 57
+   },
+   "B": {
+    "n": 17,
+    "same": 2
+   },
+   "C": {
+    "n": 4,
+    "same": 0
+   },
+   "N": {
+    "n": 0,
+    "same": 0
+   }
+  },
+  "firm": {
+   "n": 54,
+   "same": 48
+  },
+  "firm_v3": {
+   "n": 50,
+   "same": 47
+  },
+  "removed_by_odd": {
+   "n": 4,
+   "same": 1,
+   "not_same": 3
+  },
+  "missed_by_lcdb_parse": {
+   "n_enumerated": 0,
+   "n_analyzed": 0,
+   "nums": [],
+   "reproduced_same_1pct": 0,
+   "firm": {
+    "n": 0,
+    "same": 0
+   }
+  }
+ },
+ "n": 119,
+ "status": {
+  "ok": 111,
+  "error": 7,
+  "no_cutout": 1
+ },
+ "quality": {
+  "A": 75,
+  "B": 27,
+  "C": 9,
+  "null": 8
+ },
+ "lcdb_match_by_quality": [
+  [
+   "A",
+   "double",
+   6
+  ],
+  [
+   "A",
+   "other",
+   7
+  ],
+  [
+   "A",
+   "same",
+   62
+  ],
+  [
+   "B",
+   "double",
+   4
+  ],
+  [
+   "B",
+   "other",
+   18
+  ],
+  [
+   "B",
+   "same",
+   4
+  ],
+  [
+   "C",
+   "double",
+   1
+  ],
+  [
+   "C",
+   "half",
+   1
+  ],
+  [
+   "C",
+   "other",
+   6
+  ]
+ ],
+ "created": "2026-12-08T20:19:55"
+}

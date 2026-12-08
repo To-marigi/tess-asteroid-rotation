@@ -1,0 +1,75 @@
+{
+ "number": 446,
+ "sector": 44,
+ "size": 21,
+ "r_ap": 2.0,
+ "n_frames": 3224,
+ "n_good": 3172,
+ "n_tplok": 3172,
+ "n_pos": 3172,
+ "t_start": 2500.210916303129,
+ "t_end": 2524.4146810684074,
+ "cams": [
+  4
+ ],
+ "ccds": [
+  1
+ ],
+ "speed_px_d": 29.56366866091434,
+ "n_contam_cut": 30,
+ "flux_med": 534.8330130004883,
+ "name": "446 Aeternitas (A899 UB)",
+ "V_pred_med": 14.492,
+ "alpha_range": [
+  18.54152983312687,
+  19.2236
+ ],
+ "n_edge": 0,
+ "ctrl_mad_mag": [
+  0.006747470392051098,
+  0.007532455160911513,
+  0.009061356852146136,
+  0.00808065544730372
+ ],
+ "n_used": 2778,
+ "arc_days": 24.198652317478718,
+ "mag_err_med": 0.0070826331797936085,
+ "inst_mag_med": -6.825707280739018,
+ "status": "ok",
+ "cadence_min": 10.001760292507242,
+ "f_lc": 3.0485995266238217,
+ "snr": 234.28290879181085,
+ "amp_peak": 0.21385841135546102,
+ "second_f": 4.5746349237821535,
+ "second_ratio": 0.2827143897861865,
+ "ctrl_ratio": 0.0020916998954267903,
+ "n_rejected_by_ctrl": 0,
+ "rejected_f": [],
+ "P_double_h": 15.74493454479989,
+ "P_single_h": 7.872467272399945,
+ "p_odd": 0.0,
+ "amp_pp": 0.5615872253931253,
+ "resid_rms": 0.03704585014369964,
+ "chi2_red": 19.50973445378756,
+ "half_f_lc": [
+  3.0478876180391454,
+  3.046775757278397
+ ],
+ "halves_agree": [
+  true,
+  true
+ ],
+ "pixel_alias": false,
+ "v_px_d": [
+  11.24640937003096,
+  27.664331188023425
+ ],
+ "period_limited": false,
+ "alias_bad": false,
+ "ctrl_bad": false,
+ "ratio_2f": 0.11358996345377283,
+ "ratio_halff": 0.11956082152176242,
+ "ambig_half": false,
+ "ambig_double": false,
+ "quality": "A"
+}

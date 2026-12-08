@@ -1,0 +1,7 @@
+﻿num,name,P_double_h,lcdb_P,lcdb_U,firm,heldout,reason,plot,visual_note
+11,Parthenope,27.4313,13.7204,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/11_s0044.png,
+190,Ismene,4.3472,6.521,3,True,True,検証組の確かな周期で LCDB と不一致（比 0.667）,results/one/plots/190_s0044.png,
+379,Huenna,28.3074,14.141,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/379_s0044.png,
+657,Gunlod,15.9452,15.6652,3,True,True,検証組の確かな周期で LCDB と不一致（比 1.018）,results/one/plots/657_s0044.png,
+1564,Srbija,6.0897,9.135,3,True,True,検証組の確かな周期で LCDB と不一致（比 0.667）,results/one/plots/1564_s0044.png,
+3028,Zhangguoxi,9.6538,4.826,3,True,True,検証組の確かな周期で LCDB と不一致（2 倍）,results/one/plots/3028_s0044.png,
