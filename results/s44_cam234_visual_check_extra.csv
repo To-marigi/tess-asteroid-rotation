@@ -1,0 +1,10 @@
+﻿num,name,counted_in_cam,P_double_h,lcdb_P,lcdb_U,reason,plot,visual_note
+830,Petropolitana,4,170.6061566397356,39.0,2,確かな周期で LCDB（U=2）と不一致（比 4.375）。検証組ではない,results/one/plots/830_s0044.png,
+1720,Niels,2,255.5819643698052,250.9,2,確かな周期で LCDB（U=2）と不一致（比 1.019）。検証組ではない,results/one/plots/1720_s0044.png,
+1555,Dejan,3,22.277151083245883,16.96,2+,確かな周期で LCDB（U=2+）と不一致（比 1.314）。検証組ではない,results/one/plots/1555_s0044.png,
+1167,Dubiago,4,35.31171561234551,34.818,2,確かな周期で LCDB（U=2）と不一致（比 1.014）。検証組ではない,results/one/plots/1167_s0044.png,
+2160,Spitzer,2,5.179383834342671,5.9,2-,確かな周期で LCDB（U=2-）と不一致（比 0.878）。検証組ではない,results/one/plots/2160_s0044.png,
+1854,Skvortsov,4,194.0023511410156,78.5,2,確かな周期で LCDB（U=2）と不一致（比 2.471）。検証組ではない,results/one/plots/1854_s0044.png,
+13249,Marcallen,3,192.1862636948977,90.07,2,確かな周期で LCDB（U=2）と不一致（比 2.134）。検証組ではない,results/one/plots/13249_s0044.png,
+6392,Takashimizuno,2,19.48751705041622,21.81,2,確かな周期で LCDB（U=2）と不一致（比 0.894）。検証組ではない,results/one/plots/6392_s0044.png,
+4558,Janesick,4,117.9224518792225,173.4,2,確かな周期で LCDB（U=2）と不一致（比 0.680）。検証組ではない,results/one/plots/4558_s0044.png,
