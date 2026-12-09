@@ -1,0 +1,46 @@
+{
+ "censuses": [
+  "results/pop_s44_c1_d4_v17_census.csv",
+  "results/pop_s44_c1_d123_v17_census.csv",
+  "results/pop_s44_c2_v17_census.csv",
+  "results/pop_s44_c3_v17_census.csv",
+  "results/pop_s44_c4_v17_census.csv"
+ ],
+ "pops": [
+  "data/pop_s44_c1_d1_v17.csv",
+  "data/pop_s44_c1_d2_v17.csv",
+  "data/pop_s44_c1_d3_v17.csv",
+  "data/pop_s44_c1_d4_v17.csv",
+  "data/pop_s44_c2_d1_v17.csv",
+  "data/pop_s44_c2_d2_v17.csv",
+  "data/pop_s44_c2_d3_v17.csv",
+  "data/pop_s44_c2_d4_v17.csv",
+  "data/pop_s44_c3_d1_v17.csv",
+  "data/pop_s44_c3_d2_v17.csv",
+  "data/pop_s44_c3_d3_v17.csv",
+  "data/pop_s44_c3_d4_v17.csv",
+  "data/pop_s44_c4_d1_v17.csv",
+  "data/pop_s44_c4_d2_v17.csv",
+  "data/pop_s44_c4_d3_v17.csv",
+  "data/pop_s44_c4_d4_v17.csv"
+ ],
+ "n_enumerated_union": 784,
+ "n_tesscut_confirmed": 769,
+ "n_tesscut_not_crossing": 10,
+ "n_no_cutout": 22,
+ "n_too_few": 2,
+ "n_error": 0,
+ "n_analyzed": 750,
+ "n_by_quality": {
+  "A": 377,
+  "B": 262,
+  "C": 108,
+  "N": 3
+ },
+ "n_firm": 336,
+ "n_known": 587,
+ "n_firm_unknown": 51,
+ "n_firm_v3_unknown": 45,
+ "firm_unmeasured_file": "results\\s44_all_firm_unmeasured.csv",
+ "created": "2026-12-09T20:06:42"
+}
